@@ -1,16 +1,45 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { getTranslations } from "next-intl/server";
 import { ArrowLeft, ExternalLink, Github, Star, GitFork, Clock } from "lucide-react";
 import Link from "next/link";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { resolveProject } from "@/lib/projects";
 import { projects } from "@/data/projects";
+import { caseStudies } from "@/data/case-studies";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { ProjectGallery } from "@/components/ui/ProjectGallery";
+import { CaseStudy } from "@/components/ui/CaseStudy";
+import type { Locale } from "@/types";
 
 export async function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string; locale: string }>;
+}): Promise<Metadata> {
+  const { slug, locale } = await params;
+  const project = projects.find((p) => p.slug === slug);
+  const study = caseStudies[slug]?.[locale as Locale];
+  if (!project || !study) return {};
+
+  const title = `${project.title} | Andres Porras`;
+  return {
+    title,
+    description: study.summary,
+    openGraph: {
+      title,
+      description: study.summary,
+      images: project.screenshots
+        ?.slice(0, 1)
+        .map((src) => new URL(src, "https://andresporras.dev")),
+    },
+  };
 }
 
 export default async function ProjectPage({
@@ -18,12 +47,15 @@ export default async function ProjectPage({
 }: {
   params: Promise<{ slug: string; locale: string }>;
 }) {
-  const { slug } = await params;
+  const { slug, locale } = await params;
   const project = await resolveProject(slug);
 
   if (!project) {
     notFound();
   }
+
+  const t = await getTranslations("projects");
+  const study = caseStudies[slug]?.[locale as Locale];
 
   return (
     <div className="min-h-screen pt-24 pb-20 px-4">
@@ -34,7 +66,7 @@ export default async function ProjectPage({
           className="inline-flex items-center gap-2 text-sm text-muted hover:text-foreground transition-colors mb-8"
         >
           <ArrowLeft className="h-4 w-4" />
-          Back to all projects
+          {t("back")}
         </Link>
 
         {/* Header */}
@@ -43,7 +75,7 @@ export default async function ProjectPage({
             <div>
               {project.featured && (
                 <Badge variant="accent" className="mb-3">
-                  Featured
+                  {t("featured")}
                 </Badge>
               )}
               <h1 className="font-heading text-3xl font-bold sm:text-4xl">
@@ -55,7 +87,7 @@ export default async function ProjectPage({
               {project.liveUrl && (
                 <Button href={project.liveUrl} size="sm" external>
                   <ExternalLink className="h-4 w-4" />
-                  Live Site
+                  {t("live_site")}
                 </Button>
               )}
               {project.repo && (
@@ -66,14 +98,14 @@ export default async function ProjectPage({
                   external
                 >
                   <Github className="h-4 w-4" />
-                  Source
+                  {t("source_code")}
                 </Button>
               )}
             </div>
           </div>
 
           <p className="mt-4 text-muted leading-relaxed max-w-3xl">
-            {project.resolvedDescription}
+            {study?.summary ?? project.resolvedDescription}
           </p>
 
           {/* Repo stats */}
@@ -101,11 +133,14 @@ export default async function ProjectPage({
           )}
         </div>
 
+        {/* Case study */}
+        {study && <CaseStudy study={study} />}
+
         {/* Tech Stack */}
         {project.resolvedTechStack.length > 0 && (
           <div className="mb-8">
             <h2 className="font-heading text-xl font-semibold mb-4">
-              Tech Stack
+              {t("tech_stack")}
             </h2>
             <div className="flex flex-wrap gap-2">
               {project.resolvedTechStack.map((tech) => (
@@ -121,7 +156,7 @@ export default async function ProjectPage({
         {project.resolvedScreenshots.length > 0 && (
           <div className="mb-8">
             <h2 className="font-heading text-xl font-semibold mb-4">
-              Gallery
+              {t("gallery")}
             </h2>
             <ProjectGallery
               screenshots={project.resolvedScreenshots}
