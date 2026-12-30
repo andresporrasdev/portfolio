@@ -10,6 +10,8 @@ export const experiences: Experience[] = [
       "Built about 70% of the features of LandMatch, a bilingual platform that connects tiny home seekers with land owners across Canada, with help from senior leaders and other volunteers.",
     achievements: [
       "Worked on listing land and tiny homes, search and filters, and chat between matches in Next.js and React",
+      "Spoke with stakeholders about project requirements",
+      "Worked across coding, code review and deployment",
       "Worked on the Node.js and Express backend services, with MongoDB for data persistence",
       "Helped deliver the site in English and Canadian French",
     ],
