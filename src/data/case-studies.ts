@@ -9,7 +9,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
   landmatch: {
     en: {
       summary:
-        "LandMatch is a bilingual platform by LandSeed that connects people looking for a place to put a tiny home with land owners across Canada. I built almost the whole site as a volunteer Full Stack Developer.",
+        "LandMatch is a bilingual platform by LandSeed that connects people looking for a place to put a tiny home with land owners across Canada. As a volunteer Full Stack Developer, I built about 70% of its features, with help from senior leaders and other volunteers.",
       facts: [
         { label: "Role", value: "Full Stack Developer (volunteer)" },
         { label: "Organization", value: "LandSeed" },
@@ -26,7 +26,17 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       ],
       features: [
         {
-          title: "Land and tiny home listings",
+          title: "List land and tiny homes",
+          description:
+            "The core of the platform: members publish their own land or tiny home, with the details the other side needs to decide.",
+        },
+        {
+          title: "Chat between matches",
+          description:
+            "A newer feature: when a match happens, both sides can chat to discuss the details.",
+        },
+        {
+          title: "Search and map view",
           description:
             "Searchable, paginated listings for both land and tiny homes. Land results can also be shown on a map.",
         },
@@ -63,17 +73,17 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Cookie consent that keeps optional tools, such as maps, spam protection and analytics, off until the visitor agrees.",
       ],
       contributions: [
-        "Built almost the whole site, working across the front end, the API and the database.",
-        "Developed the Next.js and React interface: land and tiny home listings with search and filters, property pages, the finance calculator and the resource library.",
-        "Built the Node.js and Express services behind it, with MongoDB for data persistence.",
-        "Delivered the site in English and Canadian French.",
+        "Built about 70% of the features, with help from senior leaders and other volunteers.",
+        "Worked on the main user flows in Next.js and React: listing land and tiny homes, search and filters, property pages, chat between matches and the finance calculator.",
+        "Worked on the Node.js and Express services behind them, with MongoDB for data persistence.",
+        "Helped deliver the site in English and Canadian French.",
       ],
       process:
         "The first version was written by hand. Over the past year, we have used AI coding tools (Claude, GitHub Copilot and Gemini) to build the platform.",
     },
     fr: {
       summary:
-        "LandMatch est une plateforme bilingue de LandSeed qui met en relation des personnes cherchant un terrain pour leur mini-maison et des propriétaires fonciers partout au Canada. J'ai développé presque tout le site comme développeur Full Stack bénévole.",
+        "LandMatch est une plateforme bilingue de LandSeed qui met en relation des personnes cherchant un terrain pour leur mini-maison et des propriétaires fonciers partout au Canada. Comme développeur Full Stack bénévole, j'ai développé environ 70 % de ses fonctionnalités, avec l'aide de responsables expérimentés et d'autres bénévoles.",
       facts: [
         { label: "Rôle", value: "Développeur Full Stack (bénévole)" },
         { label: "Organisation", value: "LandSeed" },
@@ -90,7 +100,17 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       ],
       features: [
         {
-          title: "Annonces de terrains et de mini-maisons",
+          title: "Publication de terrains et de mini-maisons",
+          description:
+            "Le cœur de la plateforme : les membres publient leur propre terrain ou mini-maison, avec les renseignements dont l'autre partie a besoin pour se décider.",
+        },
+        {
+          title: "Clavardage entre personnes jumelées",
+          description:
+            "Une fonctionnalité plus récente : lorsqu'un jumelage a lieu, les deux parties peuvent clavarder pour discuter des détails.",
+        },
+        {
+          title: "Recherche et vue sur carte",
           description:
             "Des annonces paginées avec recherche, pour les terrains comme pour les mini-maisons. Les terrains peuvent aussi être affichés sur une carte.",
         },
@@ -127,17 +147,17 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Consentement aux témoins qui laisse désactivés les outils facultatifs, comme les cartes, la protection antipourriel et l'analytique, jusqu'à l'accord du visiteur.",
       ],
       contributions: [
-        "Développement de presque tout le site, de l'interface à l'API et à la base de données.",
-        "Création de l'interface en Next.js et React : annonces de terrains et de mini-maisons avec recherche et filtres, pages de propriété, calculatrice financière et bibliothèque de ressources.",
-        "Développement des services Node.js et Express qui l'alimentent, avec MongoDB pour la persistance des données.",
-        "Livraison du site en anglais et en français canadien.",
+        "Développement d'environ 70 % des fonctionnalités, avec l'aide de responsables expérimentés et d'autres bénévoles.",
+        "Travail sur les principaux parcours en Next.js et React : publication de terrains et de mini-maisons, recherche et filtres, pages de propriété, clavardage entre personnes jumelées et calculatrice financière.",
+        "Travail sur les services Node.js et Express qui les alimentent, avec MongoDB pour la persistance des données.",
+        "Participation à la livraison du site en anglais et en français canadien.",
       ],
       process:
         "La première version a été écrite à la main. Depuis un an, nous utilisons des outils de programmation assistée par IA (Claude, GitHub Copilot et Gemini) pour développer la plateforme.",
     },
     es: {
       summary:
-        "LandMatch es una plataforma bilingüe de LandSeed que conecta a personas que buscan un terreno para su casa pequeña con propietarios de terrenos en todo Canadá. Desarrollé casi todo el sitio como desarrollador Full Stack voluntario.",
+        "LandMatch es una plataforma bilingüe de LandSeed que conecta a personas que buscan un terreno para su casa pequeña con propietarios de terrenos en todo Canadá. Como desarrollador Full Stack voluntario, desarrollé alrededor del 70 % de sus funciones, con la ayuda de líderes sénior y otros voluntarios.",
       facts: [
         { label: "Rol", value: "Desarrollador Full Stack (voluntario)" },
         { label: "Organización", value: "LandSeed" },
@@ -154,7 +174,17 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       ],
       features: [
         {
-          title: "Anuncios de terrenos y casas pequeñas",
+          title: "Publicación de terrenos y casas pequeñas",
+          description:
+            "El centro de la plataforma: los miembros publican su propio terreno o casa pequeña, con los datos que la otra parte necesita para decidir.",
+        },
+        {
+          title: "Chat entre coincidencias",
+          description:
+            "Una función más reciente: cuando hay una coincidencia, ambas partes pueden chatear para hablar de los detalles.",
+        },
+        {
+          title: "Búsqueda y vista de mapa",
           description:
             "Anuncios paginados con búsqueda, tanto de terrenos como de casas pequeñas. Los terrenos también se pueden ver en un mapa.",
         },
@@ -191,10 +221,10 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Consentimiento de cookies que mantiene desactivadas las herramientas opcionales, como mapas, protección contra spam y analítica, hasta que el visitante acepta.",
       ],
       contributions: [
-        "Desarrollo de casi todo el sitio, desde la interfaz hasta la API y la base de datos.",
-        "Creación de la interfaz en Next.js y React: anuncios de terrenos y casas pequeñas con búsqueda y filtros, páginas de propiedad, calculadora financiera y biblioteca de recursos.",
-        "Desarrollo de los servicios en Node.js y Express que la alimentan, con MongoDB para la persistencia de datos.",
-        "Entrega del sitio en inglés y francés canadiense.",
+        "Desarrollo de alrededor del 70 % de las funciones, con la ayuda de líderes sénior y otros voluntarios.",
+        "Trabajo en los flujos principales en Next.js y React: publicación de terrenos y casas pequeñas, búsqueda y filtros, páginas de propiedad, chat entre coincidencias y calculadora financiera.",
+        "Trabajo en los servicios de Node.js y Express que los alimentan, con MongoDB para la persistencia de datos.",
+        "Participación en la entrega del sitio en inglés y francés canadiense.",
       ],
       process:
         "La primera versión se escribió a mano. Durante el último año hemos usado herramientas de programación con IA (Claude, GitHub Copilot y Gemini) para desarrollar la plataforma.",
