@@ -74,6 +74,8 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       ],
       contributions: [
         "Built about 70% of the features, with help from senior leaders and other volunteers.",
+        "Spoke with stakeholders about the requirements for the project.",
+        "Worked across coding, code review and deployment.",
         "Worked on the main user flows in Next.js and React: listing land and tiny homes, search and filters, property pages, chat between matches and the finance calculator.",
         "Worked on the Node.js and Express services behind them, with MongoDB for data persistence.",
         "Helped deliver the site in English and Canadian French.",
@@ -148,6 +150,8 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       ],
       contributions: [
         "Développement d'environ 70 % des fonctionnalités, avec l'aide de responsables expérimentés et d'autres bénévoles.",
+        "Échanges avec les parties prenantes sur les exigences du projet.",
+        "Participation à la programmation, à la revue de code et au déploiement.",
         "Travail sur les principaux parcours en Next.js et React : publication de terrains et de mini-maisons, recherche et filtres, pages de propriété, clavardage entre personnes jumelées et calculatrice financière.",
         "Travail sur les services Node.js et Express qui les alimentent, avec MongoDB pour la persistance des données.",
         "Participation à la livraison du site en anglais et en français canadien.",
@@ -222,6 +226,8 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       ],
       contributions: [
         "Desarrollo de alrededor del 70 % de las funciones, con la ayuda de líderes sénior y otros voluntarios.",
+        "Conversaciones con las partes interesadas sobre los requisitos del proyecto.",
+        "Participación en la programación, la revisión de código y el despliegue.",
         "Trabajo en los flujos principales en Next.js y React: publicación de terrenos y casas pequeñas, búsqueda y filtros, páginas de propiedad, chat entre coincidencias y calculadora financiera.",
         "Trabajo en los servicios de Node.js y Express que los alimentan, con MongoDB para la persistencia de datos.",
         "Participación en la entrega del sitio en inglés y francés canadiense.",
