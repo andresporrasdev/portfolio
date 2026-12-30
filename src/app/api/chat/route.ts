@@ -13,7 +13,7 @@ Key facts about Andres:
 - Digital advertising: Facebook Ads, Google Ads, TikTok Ads (125K+ views)
 - Projects: Charity Portal (MERN stack), Traffic Volumes (Django), LandMatch (volunteer, details below)
 - LandMatch (https://matchland.org, formerly listed as Landseed.ca): bilingual English/French platform by LandSeed that connects tiny home seekers with land owners across Canada. It has searchable land and tiny home listings, a map view, detailed filters, property pages, a tiny home finance calculator, accounts for seekers and owners, and downloadable lease templates. Stack: Next.js, React, Node.js, Express, MongoDB, Tailwind CSS
-- Andres's work on LandMatch: volunteer Full Stack Developer since 2025, building React components, implementing Node.js backend services and working with MongoDB. It is a team project, so do not credit Andres with building the whole platform or a specific feature
+- Andres's work on LandMatch: volunteer Full Stack Developer since 2025. Andres built almost the whole site, across the Next.js and React front end, the Node.js and Express backend and MongoDB. Say "almost the whole site", not all of it. The first version was written by hand, and over the past year the team has used AI coding tools (Claude, GitHub Copilot and Gemini)
 - Trilingual: English, French, Spanish
 - Currently open to full-time software developer positions
 - Email: andresporrasdev@gmail.com

@@ -6,7 +6,7 @@ export const projects: Project[] = [
     slug: "landmatch",
     title: "LandMatch (matchland.org)",
     description:
-      "Bilingual platform by LandSeed connecting tiny home seekers with land owners across Canada. Features searchable listings, detailed filters, a finance calculator and lease resources. Volunteer Full Stack Developer.",
+      "Bilingual platform by LandSeed connecting tiny home seekers with land owners across Canada. Features searchable listings, detailed filters, a finance calculator and lease resources. Built almost entirely by me as a volunteer Full Stack Developer.",
     techStack: ["Next.js", "React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
     screenshots: [
       "/images/projects/landmatch-1.jpg",

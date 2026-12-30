@@ -71,7 +71,7 @@ export const timeline: TimelineMilestone[] = [
     year: "2025",
     title: "Volunteer Developer — LandMatch by LandSeed",
     description:
-      "Joined LandSeed as a volunteer Full Stack Developer on LandMatch (matchland.org), a bilingual platform connecting tiny home seekers with land owners across Canada. Working with Next.js, React, Node.js, and MongoDB.",
+      "Joined LandSeed as a volunteer Full Stack Developer and built almost the whole site for LandMatch (matchland.org), a bilingual platform connecting tiny home seekers with land owners across Canada. Working with Next.js, React, Node.js, and MongoDB.",
     type: "work",
     location: "Ontario, Canada",
     projects: ["landmatch"],
