@@ -69,20 +69,20 @@ export const timeline: TimelineMilestone[] = [
   },
   {
     year: "2025",
-    title: "Volunteer Developer — Landseed.ca",
+    title: "Volunteer Developer — LandMatch by LandSeed",
     description:
-      "Joined Landseed.ca as a volunteer Full Stack Developer, building a platform connecting tiny house enthusiasts with landowners across Canada. Working with React, Node.js, and MongoDB.",
+      "Joined LandSeed as a volunteer Full Stack Developer on LandMatch (matchland.org), a bilingual platform connecting tiny home seekers with land owners across Canada. Working with Next.js, React, Node.js, and MongoDB.",
     type: "work",
     location: "Ontario, Canada",
-    projects: ["landseed"],
+    projects: ["landmatch"],
   },
   {
     year: "2026",
     title: "Open to Opportunities",
     description:
-      "Continuing volunteer work with Landseed.ca while actively seeking full-time software developer positions in Ontario and remote.",
+      "Continuing volunteer work on LandMatch (matchland.org) while actively seeking full-time software developer positions in Ontario and remote.",
     type: "life",
     location: "Ontario, Canada",
-    projects: ["landseed"],
+    projects: ["landmatch"],
   },
 ];

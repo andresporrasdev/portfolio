@@ -3,12 +3,19 @@ import type { Project } from "@/types";
 export const projects: Project[] = [
   // === Featured Projects ===
   {
-    slug: "landseed",
-    title: "Landseed.ca",
+    slug: "landmatch",
+    title: "LandMatch (matchland.org)",
     description:
-      "Full-stack volunteer platform connecting landowners with community gardeners. Built with modern React architecture, Node.js backend, and MongoDB for data persistence.",
-    techStack: ["React", "Node.js", "MongoDB", "Express", "Tailwind CSS"],
-    screenshots: ["/images/projects/landseed-1.png"],
+      "Bilingual platform by LandSeed connecting tiny home seekers with land owners across Canada. Features searchable listings, detailed filters, a finance calculator and lease resources. Volunteer Full Stack Developer.",
+    techStack: ["Next.js", "React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
+    screenshots: [
+      "/images/projects/landmatch-1.jpg",
+      "/images/projects/landmatch-2.jpg",
+      "/images/projects/landmatch-3.jpg",
+      "/images/projects/landmatch-4.jpg",
+      "/images/projects/landmatch-5.jpg",
+    ],
+    liveUrl: "https://matchland.org",
     featured: true,
     category: "Full Stack",
   },

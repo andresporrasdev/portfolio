@@ -2,18 +2,18 @@ import type { Experience } from "@/types";
 
 export const experiences: Experience[] = [
   {
-    company: "Landseed.ca",
+    company: "LandSeed (LandMatch, matchland.org)",
     role: "Full Stack Developer (Volunteer)",
     period: "2025 - Present",
-    location: "Ottawa, ON, Canada",
+    location: "Ontario, Canada",
     description:
-      "Contributing to a platform that connects landowners with community gardeners.",
+      "Contributing to LandMatch, a bilingual platform that connects tiny home seekers with land owners across Canada.",
     achievements: [
       "Building React components with modern architecture",
       "Implementing Node.js backend services",
       "Working with MongoDB for data persistence",
     ],
-    techStack: ["React", "Node.js", "MongoDB", "Express", "Tailwind CSS"],
+    techStack: ["Next.js", "React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
   },
   {
     company: "Acrilicol.com",
