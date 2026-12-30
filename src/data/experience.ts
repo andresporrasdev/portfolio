@@ -7,11 +7,11 @@ export const experiences: Experience[] = [
     period: "2025 - Present",
     location: "Ontario, Canada",
     description:
-      "Contributing to LandMatch, a bilingual platform that connects tiny home seekers with land owners across Canada.",
+      "Built almost the whole site for LandMatch, a bilingual platform that connects tiny home seekers with land owners across Canada.",
     achievements: [
-      "Building React components with modern architecture",
-      "Implementing Node.js backend services",
-      "Working with MongoDB for data persistence",
+      "Built the Next.js and React interface, including listings, filters, property pages and a finance calculator",
+      "Built the Node.js and Express backend services, with MongoDB for data persistence",
+      "Delivered the site in English and Canadian French",
     ],
     techStack: ["Next.js", "React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
   },

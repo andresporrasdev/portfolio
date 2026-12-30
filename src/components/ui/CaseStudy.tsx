@@ -62,6 +62,13 @@ export function CaseStudy({ study }: { study: CaseStudyData }) {
         <h2 className={heading}>{t("architecture")}</h2>
         <BulletList items={study.architecture} />
       </section>
+
+      {study.process && (
+        <section>
+          <h2 className={heading}>{t("process")}</h2>
+          <p className="text-muted leading-relaxed">{study.process}</p>
+        </section>
+      )}
     </article>
   );
 }
