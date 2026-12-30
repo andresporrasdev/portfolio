@@ -2,28 +2,43 @@ import type { GitHubRepoData } from "@/types";
 
 const GITHUB_USERNAME = "andresporrasdev";
 const GITHUB_API = "https://api.github.com";
+const GITHUB_RAW = "https://raw.githubusercontent.com";
 
-function getHeaders(): HeadersInit {
-  const headers: HeadersInit = {
-    Accept: "application/vnd.github.v3+json",
-  };
-  if (process.env.GITHUB_TOKEN) {
-    headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+async function fetchGitHubApi(
+  path: string,
+  accept: string = "application/vnd.github.v3+json"
+): Promise<Response> {
+  const url = `${GITHUB_API}${path}`;
+  const request = (headers: HeadersInit) =>
+    fetch(url, { headers, next: { revalidate: 3600 } });
+
+  const token = process.env.GITHUB_TOKEN;
+  let res = await request(
+    token
+      ? { Accept: accept, Authorization: `Bearer ${token}` }
+      : { Accept: accept }
+  );
+
+  // GitHub rejects an expired or revoked token even for public repos,
+  // so retry anonymously instead of losing the data.
+  if (res.status === 401 && token) {
+    console.error(
+      "[github] GITHUB_TOKEN was rejected (401). It is probably expired; retrying without it."
+    );
+    res = await request({ Accept: accept });
   }
-  return headers;
+
+  if (!res.ok) {
+    console.error(`[github] ${path} failed with status ${res.status}`);
+  }
+  return res;
 }
 
 export async function getRepoData(
   repoName: string
 ): Promise<GitHubRepoData | null> {
   try {
-    const res = await fetch(
-      `${GITHUB_API}/repos/${GITHUB_USERNAME}/${repoName}`,
-      {
-        headers: getHeaders(),
-        next: { revalidate: 3600 },
-      }
-    );
+    const res = await fetchGitHubApi(`/repos/${GITHUB_USERNAME}/${repoName}`);
 
     if (!res.ok) return null;
 
@@ -46,18 +61,24 @@ export async function getRepoData(
 export async function getRepoReadme(
   repoName: string
 ): Promise<string | null> {
+  // Public READMEs are served raw without a token or API quota.
+  // HEAD resolves to the default branch.
   try {
-    const res = await fetch(
-      `${GITHUB_API}/repos/${GITHUB_USERNAME}/${repoName}/readme`,
-      {
-        headers: {
-          ...getHeaders(),
-          Accept: "application/vnd.github.v3.raw",
-        },
-        next: { revalidate: 3600 },
-      }
+    const raw = await fetch(
+      `${GITHUB_RAW}/${GITHUB_USERNAME}/${repoName}/HEAD/README.md`,
+      { next: { revalidate: 3600 } }
     );
+    if (raw.ok) return await raw.text();
+  } catch {
+    // Fall through to the API
+  }
 
+  // The API also finds READMEs with a different file name or location
+  try {
+    const res = await fetchGitHubApi(
+      `/repos/${GITHUB_USERNAME}/${repoName}/readme`,
+      "application/vnd.github.v3.raw"
+    );
     if (!res.ok) return null;
     return await res.text();
   } catch {
@@ -68,7 +89,7 @@ export async function getRepoReadme(
 export function parseReadmeImages(
   readme: string,
   repoName: string,
-  defaultBranch: string = "main"
+  defaultBranch: string = "HEAD"
 ): string[] {
   const images: string[] = [];
 
@@ -100,7 +121,7 @@ function resolveGitHubImageUrl(
 
   // Relative path — convert to raw GitHub URL
   const cleanPath = url.replace(/^\.\//, "");
-  return `https://raw.githubusercontent.com/${GITHUB_USERNAME}/${repoName}/${defaultBranch}/${cleanPath}`;
+  return `${GITHUB_RAW}/${GITHUB_USERNAME}/${repoName}/${defaultBranch}/${cleanPath}`;
 }
 
 export function parseReadmeDescription(readme: string): string {
@@ -119,8 +140,8 @@ export function parseReadmeDescription(readme: string): string {
     ) {
       continue;
     }
-    // Found a paragraph
-    return trimmed;
+    // Found a paragraph (drop the marker if it is a blockquote)
+    return trimmed.replace(/^>\s*/, "");
   }
   return "";
 }
