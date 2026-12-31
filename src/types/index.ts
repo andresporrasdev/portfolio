@@ -21,6 +21,19 @@ export interface Project {
   category: "Full Stack" | "WordPress/CMS" | "API" | "Mobile" | "Frontend";
 }
 
+export type Locale = "en" | "fr" | "es";
+
+export interface CaseStudy {
+  summary: string;
+  facts: { label: string; value: string }[];
+  problem: string;
+  audience: string[];
+  features: { title: string; description: string }[];
+  architecture: string[];
+  contributions: string[];
+  process?: string;
+}
+
 export interface GitHubRepoData {
   description: string | null;
   language: string | null;

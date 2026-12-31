@@ -46,6 +46,7 @@ Personal portfolio website for Andres Porras, a Full Stack Developer based in On
 - `src/data/skills.ts` — categorized skill groups
 - `src/data/education.ts` — education entries
 - `src/data/timeline.ts` — career journey milestones
+- `src/data/case-studies.ts` — optional long-form write-ups per project slug, in EN/FR/ES
 
 ### GitHub Auto-Fetch
 - Public repos in `projects.ts` only need `{ slug, repo, category }` — everything else comes from GitHub API + README
@@ -126,7 +127,7 @@ npm run lint         # ESLint
 
 | Project | Type | Auto-fetch |
 |---------|------|-----------|
-| Landseed.ca (featured) | Full Stack | No — private repo |
+| LandMatch, matchland.org (featured) | Full Stack | No — private repo by LandSeed, case study in `src/data/case-studies.ts` |
 | liceocervantes.edu.co (featured) | WordPress/CMS | No — local data |
 | Portfolio (featured) | Full Stack | Yes — public repo `portfolio` |
 | Charity Portal (featured) | Full Stack | Yes — public repo `Charity-Portal` |
@@ -145,4 +146,4 @@ npm run lint         # ESLint
 - **Location**: Ontario, Canada (do NOT mention Ottawa specifically)
 - **Email**: andresporrasdev@gmail.com
 - **Trilingual**: English, French, Spanish
-- **Currently**: Volunteering at Landseed.ca, open to full-time positions
+- **Currently**: Volunteering at LandSeed on LandMatch (matchland.org), open to full-time positions
