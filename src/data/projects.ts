@@ -98,11 +98,17 @@ export const projects: Project[] = [
   },
   {
     slug: "seguridad-laboral-nasbec",
-    title: "Seguridadlaboralnasbec.com",
+    title: "Seguridad Laboral Nasbec",
     description:
-      "Corporate website for occupational safety company. Built with WordPress and Divi Builder, featuring professional design and responsive layout.",
+      "Website for a Colombian occupational health and safety company, with its services organized into six groups and a callback request form. I did the whole project alone: stakeholder needs, prototype, design, development and social media promotion. Built with WordPress and Divi.",
     techStack: ["WordPress", "Divi", "CSS"],
-    screenshots: ["/images/projects/seguridad-1.png"],
+    screenshots: [
+      "/images/projects/seguridad-1.jpg",
+      "/images/projects/seguridad-2.jpg",
+      "/images/projects/seguridad-3.jpg",
+      "/images/projects/seguridad-4.jpg",
+      "/images/projects/seguridad-5.jpg",
+    ],
     liveUrl: "https://seguridadlaboralnasbec.com",
     featured: false,
     category: "WordPress/CMS",

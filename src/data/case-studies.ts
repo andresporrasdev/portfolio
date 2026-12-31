@@ -266,6 +266,185 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "La primera versión se escribió a mano. Durante el último año hemos usado herramientas de programación con IA (Claude, GitHub Copilot y Gemini) para desarrollar la plataforma.",
     },
   },
+  "seguridad-laboral-nasbec": {
+    en: {
+      summary:
+        "The website of Seguridad Laboral Nasbec, a Colombian company that helps businesses run their occupational health and safety programs. I did the whole project on my own, from talking with stakeholders to design, development and promotion.",
+      facts: [
+        { label: "Role", value: "Freelance Full Stack Developer" },
+        { label: "Client", value: "Seguridad Laboral Nasbec" },
+        { label: "Industry", value: "Occupational health and safety" },
+        { label: "Status", value: "Live with my design" },
+        { label: "Site language", value: "Spanish" },
+        { label: "Platform", value: "WordPress with Divi" },
+      ],
+      problem:
+        "Occupational health and safety is a technical field, full of standards, committees and audits. A company looking for help needs to see quickly whether a consultant covers its case and how to reach them. The site had to turn a long list of services into something a visitor can scan in a minute, and make asking for a call easy.",
+      audience: [
+        "Companies that need to design, set up or follow up on a safety management system.",
+        "Employers that need support after a workplace accident or incident.",
+        "Teams looking for training on workplace safety, quality and environmental standards.",
+      ],
+      features: [
+        {
+          title: "Services at a glance",
+          description:
+            "Six cards cover advice, accident investigation, follow-up and audits, implementation, training and system design, each with a short list of what it includes.",
+        },
+        {
+          title: "Rotating banner",
+          description:
+            "Three slides present the main lines of work: management systems, accident investigation and training.",
+        },
+        {
+          title: "Callback request form",
+          description:
+            "Visitors leave their name, mobile number and email to ask for a call. A simple sum helps keep out automated spam.",
+        },
+        {
+          title: "Company introduction",
+          description:
+            "A short description of the company next to counters for its years in service and completed projects.",
+        },
+        {
+          title: "Contact details close at hand",
+          description:
+            "Phone numbers and email sit in a bar at the top of the page and again beside the form.",
+        },
+      ],
+      architecture: [
+        "WordPress site with the page layout built in Divi.",
+        "One main page that goes from the introduction to the services and the contact form.",
+        "CSS for the company's blue and green visual identity.",
+        "Responsive layout, with a collapsible menu on phones.",
+      ],
+      contributions: [
+        "Did the whole project alone, from the first conversations to launch.",
+        "Spoke with stakeholders to find out what the company needed.",
+        "Built a prototype, then designed and developed the full website.",
+        "Organized the company's services into six groups that are easy to compare.",
+        "Promoted the site on social media.",
+      ],
+    },
+    fr: {
+      summary:
+        "Le site web de Seguridad Laboral Nasbec, une société colombienne qui aide les entreprises à gérer leurs programmes de santé et de sécurité au travail. J'ai réalisé tout le projet seul, des échanges avec les parties prenantes à la conception, au développement et à la promotion.",
+      facts: [
+        { label: "Rôle", value: "Développeur Full Stack à la pige" },
+        { label: "Client", value: "Seguridad Laboral Nasbec" },
+        { label: "Secteur", value: "Santé et sécurité au travail" },
+        { label: "Statut", value: "En ligne avec mon design" },
+        { label: "Langue du site", value: "Espagnol" },
+        { label: "Plateforme", value: "WordPress avec Divi" },
+      ],
+      problem:
+        "La santé et la sécurité au travail est un domaine technique, rempli de normes, de comités et d'audits. Une entreprise qui cherche de l'aide doit voir rapidement si un consultant répond à son besoin et comment le joindre. Le site devait transformer une longue liste de services en un contenu qui se parcourt en une minute, et permettre de demander un appel facilement.",
+      audience: [
+        "Les entreprises qui doivent concevoir, mettre en place ou suivre un système de gestion de la sécurité.",
+        "Les employeurs qui ont besoin de soutien après un accident ou un incident de travail.",
+        "Les équipes qui cherchent une formation sur les normes de sécurité, de qualité et d'environnement.",
+      ],
+      features: [
+        {
+          title: "Services en un coup d'œil",
+          description:
+            "Six fiches présentent le conseil, les enquêtes sur les accidents, le suivi et les audits, la mise en œuvre, la formation et la conception de systèmes, chacune avec une courte liste de ce qu'elle comprend.",
+        },
+        {
+          title: "Bannière défilante",
+          description:
+            "Trois diapositives présentent les principaux domaines d'activité : systèmes de gestion, enquêtes sur les accidents et formation.",
+        },
+        {
+          title: "Demande de rappel",
+          description:
+            "Les visiteurs laissent leur nom, leur numéro de cellulaire et leur courriel pour demander un appel. Une addition simple aide à bloquer les pourriels automatisés.",
+        },
+        {
+          title: "Présentation de l'entreprise",
+          description:
+            "Une courte description de l'entreprise, accompagnée de compteurs pour ses années de service et ses projets terminés.",
+        },
+        {
+          title: "Coordonnées à portée de main",
+          description:
+            "Les numéros de téléphone et le courriel figurent dans une barre en haut de la page, puis à côté du formulaire.",
+        },
+      ],
+      architecture: [
+        "Site WordPress dont la page est mise en forme avec Divi.",
+        "Une page principale qui va de la présentation aux services, puis au formulaire de contact.",
+        "CSS pour l'identité visuelle bleue et verte de l'entreprise.",
+        "Mise en page adaptative, avec un menu repliable sur téléphone.",
+      ],
+      contributions: [
+        "Réalisation de tout le projet seul, des premiers échanges à la mise en ligne.",
+        "Échanges avec les parties prenantes pour cerner les besoins de l'entreprise.",
+        "Création d'un prototype, puis conception et développement du site complet.",
+        "Organisation des services de l'entreprise en six groupes faciles à comparer.",
+        "Promotion du site sur les réseaux sociaux.",
+      ],
+    },
+    es: {
+      summary:
+        "El sitio web de Seguridad Laboral Nasbec, una empresa colombiana que ayuda a otras empresas a gestionar sus programas de seguridad y salud en el trabajo. Hice todo el proyecto solo, desde las conversaciones con las partes interesadas hasta el diseño, el desarrollo y la promoción.",
+      facts: [
+        { label: "Rol", value: "Desarrollador Full Stack independiente" },
+        { label: "Cliente", value: "Seguridad Laboral Nasbec" },
+        { label: "Sector", value: "Seguridad y salud en el trabajo" },
+        { label: "Estado", value: "En línea con mi diseño" },
+        { label: "Idioma del sitio", value: "Español" },
+        { label: "Plataforma", value: "WordPress con Divi" },
+      ],
+      problem:
+        "La seguridad y salud en el trabajo es un campo técnico, lleno de normas, comités y auditorías. Una empresa que busca ayuda necesita ver rápido si un asesor cubre su caso y cómo contactarlo. El sitio debía convertir una larga lista de servicios en algo que se pueda recorrer en un minuto, y hacer que pedir una llamada fuera fácil.",
+      audience: [
+        "Empresas que necesitan diseñar, implementar o hacer seguimiento a un sistema de gestión de la seguridad.",
+        "Empleadores que necesitan apoyo después de un accidente o incidente laboral.",
+        "Equipos que buscan capacitación en normas de seguridad, calidad y medio ambiente.",
+      ],
+      features: [
+        {
+          title: "Servicios de un vistazo",
+          description:
+            "Seis tarjetas presentan la asesoría, la investigación de accidentes, el seguimiento y las auditorías, la implementación, la capacitación y el diseño de sistemas, cada una con una lista breve de lo que incluye.",
+        },
+        {
+          title: "Banner rotativo",
+          description:
+            "Tres diapositivas presentan las principales líneas de trabajo: sistemas de gestión, investigación de accidentes y capacitaciones.",
+        },
+        {
+          title: "Solicitud de llamada",
+          description:
+            "Los visitantes dejan su nombre, celular y correo para pedir una llamada. Una suma sencilla ayuda a frenar el spam automático.",
+        },
+        {
+          title: "Presentación de la empresa",
+          description:
+            "Una descripción breve de la empresa junto a contadores de sus años en servicio y proyectos terminados.",
+        },
+        {
+          title: "Datos de contacto a la mano",
+          description:
+            "Los teléfonos y el correo aparecen en una barra en la parte superior de la página y de nuevo junto al formulario.",
+        },
+      ],
+      architecture: [
+        "Sitio en WordPress con la página diseñada en Divi.",
+        "Una página principal que va de la presentación a los servicios y al formulario de contacto.",
+        "CSS para la identidad visual azul y verde de la empresa.",
+        "Diseño adaptable, con un menú desplegable en teléfonos.",
+      ],
+      contributions: [
+        "Realización de todo el proyecto en solitario, desde las primeras conversaciones hasta el lanzamiento.",
+        "Conversaciones con las partes interesadas para conocer las necesidades de la empresa.",
+        "Creación de un prototipo y, después, diseño y desarrollo del sitio completo.",
+        "Organización de los servicios de la empresa en seis grupos fáciles de comparar.",
+        "Promoción del sitio en redes sociales.",
+      ],
+    },
+  },
   liceocervantes: {
     en: {
       summary:
