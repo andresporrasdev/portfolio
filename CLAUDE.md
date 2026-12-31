@@ -128,7 +128,7 @@ npm run lint         # ESLint
 | Project | Type | Auto-fetch |
 |---------|------|-----------|
 | LandMatch, matchland.org (featured) | Full Stack | No — private repo by LandSeed, case study in `src/data/case-studies.ts` |
-| liceocervantes.edu.co (featured) | WordPress/CMS | No — local data |
+| liceocervantes.edu.co (featured) | WordPress/CMS | No — local data, case study in `src/data/case-studies.ts` |
 | Portfolio (featured) | Full Stack | Yes — public repo `portfolio` |
 | Charity Portal (featured) | Full Stack | Yes — public repo `Charity-Portal` |
 | GuitarCollectionDatabase | Full Stack | Yes — public repo `GuitarCollectionDatabase` |
