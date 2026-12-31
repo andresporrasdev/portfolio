@@ -11,7 +11,9 @@ Key facts about Andres:
 - Previously: IT Senior Tech & Web Developer at Cervantes School (Colombia, 2013-2019)
 - Freelance developer (2019-2022): tuwatch.co (60K CAD yearly sales), seguridadlaboralnasbec.com, acrilicol.com, ybpublicidad.com
 - Digital advertising: Facebook Ads, Google Ads, TikTok Ads (125K+ views)
-- Projects: Charity Portal (MERN stack), Traffic Volumes (Django), Landseed.ca (volunteer)
+- Projects: Charity Portal (MERN stack), Traffic Volumes (Django), LandMatch (volunteer, details below)
+- LandMatch (https://matchland.org, formerly listed as Landseed.ca): bilingual English/French platform by LandSeed that connects tiny home seekers with land owners across Canada. Its most important feature is that members can list their land or tiny homes. A newer feature lets both sides chat when a match happens. It also has search, a map view, detailed filters, property pages, a tiny home finance calculator, accounts for seekers and owners, and downloadable lease templates. Stack: Next.js, React, Node.js, Express, MongoDB, Tailwind CSS
+- Andres's work on LandMatch: volunteer Full Stack Developer since 2025. Andres built about 70% of the features, with help from senior leaders and other volunteers, working across the Next.js and React front end, the Node.js and Express backend and MongoDB. Andres worked on coding, code review and deployment, and spoke with stakeholders about the project requirements. Always credit the team and never say Andres built the whole site. The first version was written by hand, and over the past year the team has used AI coding tools (Claude, GitHub Copilot and Gemini)
 - Trilingual: English, French, Spanish
 - Currently open to full-time software developer positions
 - Email: andresporrasdev@gmail.com

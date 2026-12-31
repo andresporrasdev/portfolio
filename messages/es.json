@@ -22,7 +22,7 @@
     "title": "Acerca de mí",
     "subtitle": "La historia detrás del código",
     "bio_1": "Soy un desarrollador Full Stack con sede en Ontario, Canadá con más de 6 años de experiencia construyendo aplicaciones web, desde sitios WordPress que sirven a miles de usuarios hasta aplicaciones MERN full-stack.",
-    "bio_2": "Mi trayectoria comenzó en Colombia, donde lideré las operaciones de TI en un colegio y construí sitios web para diversos clientes. En 2023, me mudé a Canadá y me gradué con honores del programa de Programación Informática del Algonquin College. Actualmente soy voluntario como desarrollador en Landseed.ca, una plataforma canadiense que conecta entusiastas de casas pequeñas con propietarios de terrenos.",
+    "bio_2": "Mi trayectoria comenzó en Colombia, donde lideré las operaciones de TI en un colegio y construí sitios web para diversos clientes. En 2023, me mudé a Canadá y me gradué con honores del programa de Programación Informática del Algonquin College. Actualmente soy voluntario como desarrollador en LandMatch (matchland.org), una plataforma de LandSeed que conecta a personas que buscan terreno para su casa pequeña con propietarios en todo Canadá.",
     "bio_3": "Aporto una combinación única de habilidades técnicas y sensibilidad de diseño — me siento cómodo con Figma e Illustrator tanto como con React y Node.js. También soy trilingüe, hablando inglés, francés y español.",
     "languages": "Idiomas",
     "english": "Inglés",
@@ -60,6 +60,14 @@
     "gallery": "Galería",
     "readme": "README",
     "updated": "Última actualización"
+  },
+  "case_study": {
+    "problem": "El problema",
+    "audience": "A quién sirve",
+    "contributions": "Mis contribuciones",
+    "process": "Desarrollo asistido por IA",
+    "features": "Qué hace la plataforma",
+    "architecture": "Cómo está construida"
   },
   "skills": {
     "title": "Habilidades y herramientas",

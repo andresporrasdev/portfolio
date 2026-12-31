@@ -41,7 +41,7 @@ GitHub: github.com/${profile.github}
 Full Stack Developer with 6+ years of experience building web applications.
 From WordPress sites serving 10,000+ users to MERN stack applications.
 Algonquin College Honours Graduate (3.66 GPA).
-Currently volunteering with Landseed.ca, building a platform for the Canadian market.
+Currently volunteering on LandMatch (matchland.org), connecting tiny home seekers with land owners across Canada.
 Trilingual: English, French, Spanish.`,
 
   skills: () => {
