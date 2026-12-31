@@ -78,9 +78,14 @@ export const projects: Project[] = [
     slug: "acrilicol",
     title: "Acrilicol.com",
     description:
-      "Informative site with live pricing for acrylic sheets. Features a Python backend service for generating invoices (PDF, print, email). More than just CMS — has custom backend logic for pricing calculations and document generation.",
-    techStack: ["WordPress", "Python", "MySQL", "PDF Generation"],
-    screenshots: ["/images/projects/acrilicol-1.png"],
+      "Website and invoicing tool for an acrylic sheet supplier in Colombia. I did the whole project alone: business needs, prototype, design, development and social media promotion. WordPress site with a published price list, plus a Python service for pricing calculations and invoices (PDF, print, email).",
+    techStack: ["WordPress", "Divi", "Python", "MySQL", "PDF Generation"],
+    screenshots: [
+      "/images/projects/acrilicol-1.jpg",
+      "/images/projects/acrilicol-2.jpg",
+      "/images/projects/acrilicol-3.jpg",
+      "/images/projects/acrilicol-4.jpg",
+    ],
     liveUrl: "https://acrilicol.com",
     featured: false,
     category: "Full Stack",

@@ -266,6 +266,194 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "La primera versión se escribió a mano. Durante el último año hemos usado herramientas de programación con IA (Claude, GitHub Copilot y Gemini) para desarrollar la plataforma.",
     },
   },
+  acrilicol: {
+    en: {
+      summary:
+        "The website of Acrilicol, a supplier of acrylic sheets in Bogotá, Colombia, that ships across the country. I did the whole project on my own, from finding out what the business needed to design, development and promotion, and I keep improving it part-time. Behind the site, a Python service I built generates the company's invoices.",
+      facts: [
+        { label: "Role", value: "Full Stack Developer" },
+        { label: "Client", value: "Acrilicol" },
+        { label: "Period", value: "Freelance at first, part-time since 2024" },
+        { label: "Status", value: "Live at acrilicol.com with my design" },
+        { label: "Site language", value: "Spanish" },
+        { label: "Source code", value: "Private" },
+      ],
+      problem:
+        "The price of an acrylic sheet depends on its type, thickness and size, so customers need a clear price list before they order. The business also has to answer them quickly and give them an invoice without preparing each one by hand. Acrilicol needed a simple site that brings in customers, and a tool that handles the paperwork behind each sale.",
+      audience: [
+        "Customers who buy acrylic sheets, and want to compare prices and order quickly.",
+        "Customers who need laser cutting or engraving.",
+        "The Acrilicol team, who prepare the invoices.",
+      ],
+      features: [
+        {
+          title: "Invoice generation",
+          description:
+            "A Python service creates each invoice as a PDF, ready to print or send by email. It is an internal tool, so it is not shown on the public site.",
+        },
+        {
+          title: "Price list",
+          description:
+            "Prices for each type of sheet, by thickness and size, are published on the home page, one click away from the first screen.",
+        },
+        {
+          title: "Orders by WhatsApp",
+          description:
+            "WhatsApp buttons in the menu, on the first screen and in a corner of the page open a chat with the message already started.",
+        },
+        {
+          title: "Call-back request",
+          description:
+            "Customers who prefer to talk leave their name and phone number in a short form.",
+        },
+        {
+          title: "Laser cutting and engraving",
+          description:
+            "A section of its own presents the laser service, with a work area of 130 by 250 cm.",
+        },
+      ],
+      architecture: [
+        "One-page WordPress site built with Divi.",
+        "Separate Python backend service for pricing calculations and for invoices as PDF, print and email.",
+        "MySQL database for product and pricing data.",
+        "Responsive layout for phones and computers.",
+        "Page caching, minified files and images that load only when they are needed.",
+      ],
+      contributions: [
+        "Did the whole project alone, from the first conversations to launch.",
+        "Spoke with the business to find out what it and its customers needed.",
+        "Built a prototype, then designed and developed the full website.",
+        "Built the Python service that generates the invoices.",
+        "Manage the MySQL database for products and prices.",
+        "Promoted the business on social media.",
+        "Keep upgrading the site and its tools. What I am most proud of is seeing customers arrive, and sales and production improve, with each upgrade.",
+      ],
+    },
+    fr: {
+      summary:
+        "Le site web d'Acrilicol, un fournisseur de feuilles d'acrylique de Bogotá, en Colombie, qui livre dans tout le pays. J'ai réalisé tout le projet seul, de l'analyse des besoins de l'entreprise à la conception, au développement et à la promotion, et je continue de l'améliorer à temps partiel. Derrière le site, un service Python que j'ai développé génère les factures de l'entreprise.",
+      facts: [
+        { label: "Rôle", value: "Développeur Full Stack" },
+        { label: "Client", value: "Acrilicol" },
+        { label: "Période", value: "D'abord à la pige, à temps partiel depuis 2024" },
+        { label: "Statut", value: "En ligne sur acrilicol.com avec mon design" },
+        { label: "Langue du site", value: "Espagnol" },
+        { label: "Code source", value: "Privé" },
+      ],
+      problem:
+        "Le prix d'une feuille d'acrylique dépend de son type, de son épaisseur et de son format. Les clients ont donc besoin d'une liste de prix claire avant de commander. L'entreprise doit aussi leur répondre rapidement et leur remettre une facture sans préparer chacune à la main. Il fallait à Acrilicol un site simple qui attire des clients, et un outil qui s'occupe des documents derrière chaque vente.",
+      audience: [
+        "Les clients qui achètent des feuilles d'acrylique et veulent comparer les prix et commander rapidement.",
+        "Les clients qui ont besoin de découpe ou de gravure au laser.",
+        "L'équipe d'Acrilicol, qui prépare les factures.",
+      ],
+      features: [
+        {
+          title: "Génération de factures",
+          description:
+            "Un service Python crée chaque facture en PDF, prête à imprimer ou à envoyer par courriel. C'est un outil interne, il n'apparaît donc pas sur le site public.",
+        },
+        {
+          title: "Liste de prix",
+          description:
+            "Les prix de chaque type de feuille, selon l'épaisseur et le format, sont publiés sur la page d'accueil, à un clic du premier écran.",
+        },
+        {
+          title: "Commandes par WhatsApp",
+          description:
+            "Des boutons WhatsApp dans le menu, sur le premier écran et dans un coin de la page ouvrent une conversation avec un message déjà commencé.",
+        },
+        {
+          title: "Demande de rappel",
+          description:
+            "Les clients qui préfèrent parler laissent leur nom et leur numéro de téléphone dans un court formulaire.",
+        },
+        {
+          title: "Découpe et gravure au laser",
+          description:
+            "Une section distincte présente le service laser, avec une surface de travail de 130 sur 250 cm.",
+        },
+      ],
+      architecture: [
+        "Site WordPress d'une seule page, construit avec Divi.",
+        "Service Python séparé pour le calcul des prix et pour les factures en PDF, à imprimer ou à envoyer par courriel.",
+        "Base de données MySQL pour les produits et les prix.",
+        "Mise en page adaptée aux téléphones et aux ordinateurs.",
+        "Mise en cache des pages, fichiers minifiés et images chargées seulement au besoin.",
+      ],
+      contributions: [
+        "Réalisation de tout le projet seul, des premiers échanges à la mise en ligne.",
+        "Échanges avec l'entreprise pour cerner ses besoins et ceux de ses clients.",
+        "Création d'un prototype, puis conception et développement du site complet.",
+        "Développement du service Python qui génère les factures.",
+        "Gestion de la base de données MySQL des produits et des prix.",
+        "Promotion de l'entreprise sur les réseaux sociaux.",
+        "Amélioration continue du site et de ses outils. Ma plus grande fierté est de voir les clients arriver, et les ventes et la production s'améliorer, à chaque mise à niveau.",
+      ],
+    },
+    es: {
+      summary:
+        "El sitio web de Acrilicol, un proveedor de láminas de acrílico de Bogotá, Colombia, con envíos a todo el país. Hice todo el proyecto solo, desde conocer las necesidades del negocio hasta el diseño, el desarrollo y la promoción, y lo sigo mejorando a tiempo parcial. Detrás del sitio, un servicio en Python que desarrollé genera las facturas de la empresa.",
+      facts: [
+        { label: "Rol", value: "Desarrollador Full Stack" },
+        { label: "Cliente", value: "Acrilicol" },
+        { label: "Período", value: "Primero como freelance, a tiempo parcial desde 2024" },
+        { label: "Estado", value: "En línea en acrilicol.com con mi diseño" },
+        { label: "Idioma del sitio", value: "Español" },
+        { label: "Código fuente", value: "Privado" },
+      ],
+      problem:
+        "El precio de una lámina de acrílico depende del tipo, el grosor y el tamaño, así que los clientes necesitan una lista de precios clara antes de hacer un pedido. El negocio también tiene que responderles rápido y entregarles una factura sin preparar cada una a mano. Acrilicol necesitaba un sitio sencillo que atrajera clientes y una herramienta que se encargara de los documentos detrás de cada venta.",
+      audience: [
+        "Clientes que compran láminas de acrílico y quieren comparar precios y hacer su pedido rápido.",
+        "Clientes que necesitan corte o grabado láser.",
+        "El equipo de Acrilicol, que prepara las facturas.",
+      ],
+      features: [
+        {
+          title: "Generación de facturas",
+          description:
+            "Un servicio en Python crea cada factura en PDF, lista para imprimir o enviar por correo. Es una herramienta interna, por eso no aparece en el sitio público.",
+        },
+        {
+          title: "Lista de precios",
+          description:
+            "Los precios de cada tipo de lámina, por grosor y tamaño, están publicados en la página de inicio, a un clic de la primera pantalla.",
+        },
+        {
+          title: "Pedidos por WhatsApp",
+          description:
+            "Los botones de WhatsApp en el menú, en la primera pantalla y en una esquina de la página abren un chat con el mensaje ya empezado.",
+        },
+        {
+          title: "Solicitud de llamada",
+          description:
+            "Los clientes que prefieren hablar dejan su nombre y su teléfono en un formulario corto.",
+        },
+        {
+          title: "Corte y grabado láser",
+          description:
+            "Una sección propia presenta el servicio láser, con un área de trabajo de 130 por 250 cm.",
+        },
+      ],
+      architecture: [
+        "Sitio en WordPress de una sola página, construido con Divi.",
+        "Servicio independiente en Python para el cálculo de precios y para las facturas en PDF, impresas o por correo.",
+        "Base de datos MySQL para los productos y los precios.",
+        "Diseño adaptable a teléfonos y computadores.",
+        "Caché de páginas, archivos minificados e imágenes que se cargan solo cuando se necesitan.",
+      ],
+      contributions: [
+        "Realización de todo el proyecto en solitario, desde las primeras conversaciones hasta el lanzamiento.",
+        "Conversaciones con el negocio para conocer sus necesidades y las de sus clientes.",
+        "Creación de un prototipo y, después, diseño y desarrollo del sitio completo.",
+        "Desarrollo del servicio en Python que genera las facturas.",
+        "Administración de la base de datos MySQL de productos y precios.",
+        "Promoción del negocio en redes sociales.",
+        "Mejora continua del sitio y de sus herramientas. Lo que más me enorgullece es ver que llegan clientes y que las ventas y la producción mejoran con cada actualización.",
+      ],
+    },
+  },
   liceocervantes: {
     en: {
       summary:
