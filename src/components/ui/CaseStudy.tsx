@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { CaseStudy as CaseStudyData } from "@/types";
 
@@ -39,6 +40,24 @@ export function CaseStudy({ study }: { study: CaseStudyData }) {
       <section>
         <h2 className={heading}>{t("contributions")}</h2>
         <BulletList items={study.contributions} />
+        {study.commitCharts && (
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            {study.commitCharts.map((chart) => (
+              <figure key={chart.src}>
+                <Image
+                  src={chart.src}
+                  alt={chart.caption}
+                  width={707}
+                  height={465}
+                  className="h-auto w-full rounded-xl border border-border"
+                />
+                <figcaption className="mt-2 text-sm text-muted">
+                  {chart.caption}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        )}
       </section>
 
       <section>

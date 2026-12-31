@@ -80,6 +80,16 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Worked on the Node.js and Express services behind them, with MongoDB for data persistence.",
         "Helped deliver the site in English and Canadian French.",
       ],
+      commitCharts: [
+        {
+          src: "/images/projects/landmatch-commits-backend.png",
+          caption: "Backend: 152 commits, the most of any contributor (GitHub, December 2026)",
+        },
+        {
+          src: "/images/projects/landmatch-commits-frontend.png",
+          caption: "Frontend: 243 commits, the most of any contributor (GitHub, December 2026)",
+        },
+      ],
       process:
         "The first version was written by hand. Over the past year, we have used AI coding tools (Claude, GitHub Copilot and Gemini) to build the platform.",
     },
@@ -156,6 +166,16 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Travail sur les services Node.js et Express qui les alimentent, avec MongoDB pour la persistance des données.",
         "Participation à la livraison du site en anglais et en français canadien.",
       ],
+      commitCharts: [
+        {
+          src: "/images/projects/landmatch-commits-backend.png",
+          caption: "Backend : 152 commits, le plus grand nombre parmi tous les contributeurs (GitHub, décembre 2026)",
+        },
+        {
+          src: "/images/projects/landmatch-commits-frontend.png",
+          caption: "Frontend : 243 commits, le plus grand nombre parmi tous les contributeurs (GitHub, décembre 2026)",
+        },
+      ],
       process:
         "La première version a été écrite à la main. Depuis un an, nous utilisons des outils de programmation assistée par IA (Claude, GitHub Copilot et Gemini) pour développer la plateforme.",
     },
@@ -231,6 +251,16 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Trabajo en los flujos principales en Next.js y React: publicación de terrenos y casas pequeñas, búsqueda y filtros, páginas de propiedad, chat entre coincidencias y calculadora financiera.",
         "Trabajo en los servicios de Node.js y Express que los alimentan, con MongoDB para la persistencia de datos.",
         "Participación en la entrega del sitio en inglés y francés canadiense.",
+      ],
+      commitCharts: [
+        {
+          src: "/images/projects/landmatch-commits-backend.png",
+          caption: "Backend: 152 commits, la mayor cantidad entre todos los colaboradores (GitHub, diciembre de 2026)",
+        },
+        {
+          src: "/images/projects/landmatch-commits-frontend.png",
+          caption: "Frontend: 243 commits, la mayor cantidad entre todos los colaboradores (GitHub, diciembre de 2026)",
+        },
       ],
       process:
         "La primera versión se escribió a mano. Durante el último año hemos usado herramientas de programación con IA (Claude, GitHub Copilot y Gemini) para desarrollar la plataforma.",
