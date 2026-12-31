@@ -31,6 +31,7 @@ export interface CaseStudy {
   features: { title: string; description: string }[];
   architecture: string[];
   contributions: string[];
+  commitCharts?: { src: string; caption: string }[];
   process?: string;
 }
 
