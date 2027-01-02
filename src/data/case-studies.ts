@@ -13,7 +13,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       facts: [
         { label: "Role", value: "Freelance Full Stack Developer" },
         { label: "Client", value: "Seguridad Laboral Nasbec" },
-        { label: "Industry", value: "Occupational health and safety" },
+        { label: "Period", value: "Weekend project in 2018, freelance work 2019 – 2022" },
         { label: "Status", value: "Live with my design" },
         { label: "Site language", value: "Spanish" },
         { label: "Platform", value: "WordPress with Divi" },
@@ -72,7 +72,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       facts: [
         { label: "Rôle", value: "Développeur Full Stack à la pige" },
         { label: "Client", value: "Seguridad Laboral Nasbec" },
-        { label: "Secteur", value: "Santé et sécurité au travail" },
+        { label: "Période", value: "Projet de fin de semaine en 2018, travail à la pige de 2019 à 2022" },
         { label: "Statut", value: "En ligne avec mon design" },
         { label: "Langue du site", value: "Espagnol" },
         { label: "Plateforme", value: "WordPress avec Divi" },
@@ -131,7 +131,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       facts: [
         { label: "Rol", value: "Desarrollador Full Stack independiente" },
         { label: "Cliente", value: "Seguridad Laboral Nasbec" },
-        { label: "Sector", value: "Seguridad y salud en el trabajo" },
+        { label: "Período", value: "Proyecto de fin de semana en 2018, trabajo independiente 2019 – 2022" },
         { label: "Estado", value: "En línea con mi diseño" },
         { label: "Idioma del sitio", value: "Español" },
         { label: "Plataforma", value: "WordPress con Divi" },
