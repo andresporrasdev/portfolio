@@ -173,6 +173,185 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       ],
     },
   },
+  "seguridad-laboral-nasbec": {
+    en: {
+      summary:
+        "The website of Seguridad Laboral Nasbec, a Colombian company that helps businesses run their occupational health and safety programs. I did the whole project on my own, from talking with stakeholders to design, development and promotion.",
+      facts: [
+        { label: "Role", value: "Freelance Full Stack Developer" },
+        { label: "Client", value: "Seguridad Laboral Nasbec" },
+        { label: "Period", value: "Weekend project in 2018, freelance work 2019 – 2022" },
+        { label: "Status", value: "Live with my design" },
+        { label: "Site language", value: "Spanish" },
+        { label: "Platform", value: "WordPress with Divi" },
+      ],
+      problem:
+        "Occupational health and safety is a technical field, full of standards, committees and audits. A company looking for help needs to see quickly whether a consultant covers its case and how to reach them. The site had to turn a long list of services into something a visitor can scan in a minute, and make asking for a call easy.",
+      audience: [
+        "Companies that need to design, set up or follow up on a safety management system.",
+        "Employers that need support after a workplace accident or incident.",
+        "Teams looking for training on workplace safety, quality and environmental standards.",
+      ],
+      features: [
+        {
+          title: "Services at a glance",
+          description:
+            "Six cards cover advice, accident investigation, follow-up and audits, implementation, training and system design, each with a short list of what it includes.",
+        },
+        {
+          title: "Rotating banner",
+          description:
+            "Three slides present the main lines of work: management systems, accident investigation and training.",
+        },
+        {
+          title: "Callback request form",
+          description:
+            "Visitors leave their name, mobile number and email to ask for a call. A simple sum helps keep out automated spam.",
+        },
+        {
+          title: "Company introduction",
+          description:
+            "A short description of the company next to counters for its years in service and completed projects.",
+        },
+        {
+          title: "Contact details close at hand",
+          description:
+            "Phone numbers and email sit in a bar at the top of the page and again beside the form.",
+        },
+      ],
+      architecture: [
+        "WordPress site with the page layout built in Divi.",
+        "One main page that goes from the introduction to the services and the contact form.",
+        "CSS for the company's blue and green visual identity.",
+        "Responsive layout, with a collapsible menu on phones.",
+      ],
+      contributions: [
+        "Did the whole project alone, from the first conversations to launch.",
+        "Spoke with stakeholders to find out what the company needed.",
+        "Built a prototype, then designed and developed the full website.",
+        "Organized the company's services into six groups that are easy to compare.",
+        "Promoted the site on social media.",
+      ],
+    },
+    fr: {
+      summary:
+        "Le site web de Seguridad Laboral Nasbec, une société colombienne qui aide les entreprises à gérer leurs programmes de santé et de sécurité au travail. J'ai réalisé tout le projet seul, des échanges avec les parties prenantes à la conception, au développement et à la promotion.",
+      facts: [
+        { label: "Rôle", value: "Développeur Full Stack à la pige" },
+        { label: "Client", value: "Seguridad Laboral Nasbec" },
+        { label: "Période", value: "Projet de fin de semaine en 2018, travail à la pige de 2019 à 2022" },
+        { label: "Statut", value: "En ligne avec mon design" },
+        { label: "Langue du site", value: "Espagnol" },
+        { label: "Plateforme", value: "WordPress avec Divi" },
+      ],
+      problem:
+        "La santé et la sécurité au travail est un domaine technique, rempli de normes, de comités et d'audits. Une entreprise qui cherche de l'aide doit voir rapidement si un consultant répond à son besoin et comment le joindre. Le site devait transformer une longue liste de services en un contenu qui se parcourt en une minute, et permettre de demander un appel facilement.",
+      audience: [
+        "Les entreprises qui doivent concevoir, mettre en place ou suivre un système de gestion de la sécurité.",
+        "Les employeurs qui ont besoin de soutien après un accident ou un incident de travail.",
+        "Les équipes qui cherchent une formation sur les normes de sécurité, de qualité et d'environnement.",
+      ],
+      features: [
+        {
+          title: "Services en un coup d'œil",
+          description:
+            "Six fiches présentent le conseil, les enquêtes sur les accidents, le suivi et les audits, la mise en œuvre, la formation et la conception de systèmes, chacune avec une courte liste de ce qu'elle comprend.",
+        },
+        {
+          title: "Bannière défilante",
+          description:
+            "Trois diapositives présentent les principaux domaines d'activité : systèmes de gestion, enquêtes sur les accidents et formation.",
+        },
+        {
+          title: "Demande de rappel",
+          description:
+            "Les visiteurs laissent leur nom, leur numéro de cellulaire et leur courriel pour demander un appel. Une addition simple aide à bloquer les pourriels automatisés.",
+        },
+        {
+          title: "Présentation de l'entreprise",
+          description:
+            "Une courte description de l'entreprise, accompagnée de compteurs pour ses années de service et ses projets terminés.",
+        },
+        {
+          title: "Coordonnées à portée de main",
+          description:
+            "Les numéros de téléphone et le courriel figurent dans une barre en haut de la page, puis à côté du formulaire.",
+        },
+      ],
+      architecture: [
+        "Site WordPress dont la page est mise en forme avec Divi.",
+        "Une page principale qui va de la présentation aux services, puis au formulaire de contact.",
+        "CSS pour l'identité visuelle bleue et verte de l'entreprise.",
+        "Mise en page adaptative, avec un menu repliable sur téléphone.",
+      ],
+      contributions: [
+        "Réalisation de tout le projet seul, des premiers échanges à la mise en ligne.",
+        "Échanges avec les parties prenantes pour cerner les besoins de l'entreprise.",
+        "Création d'un prototype, puis conception et développement du site complet.",
+        "Organisation des services de l'entreprise en six groupes faciles à comparer.",
+        "Promotion du site sur les réseaux sociaux.",
+      ],
+    },
+    es: {
+      summary:
+        "El sitio web de Seguridad Laboral Nasbec, una empresa colombiana que ayuda a otras empresas a gestionar sus programas de seguridad y salud en el trabajo. Hice todo el proyecto solo, desde las conversaciones con las partes interesadas hasta el diseño, el desarrollo y la promoción.",
+      facts: [
+        { label: "Rol", value: "Desarrollador Full Stack independiente" },
+        { label: "Cliente", value: "Seguridad Laboral Nasbec" },
+        { label: "Período", value: "Proyecto de fin de semana en 2018, trabajo independiente 2019 – 2022" },
+        { label: "Estado", value: "En línea con mi diseño" },
+        { label: "Idioma del sitio", value: "Español" },
+        { label: "Plataforma", value: "WordPress con Divi" },
+      ],
+      problem:
+        "La seguridad y salud en el trabajo es un campo técnico, lleno de normas, comités y auditorías. Una empresa que busca ayuda necesita ver rápido si un asesor cubre su caso y cómo contactarlo. El sitio debía convertir una larga lista de servicios en algo que se pueda recorrer en un minuto, y hacer que pedir una llamada fuera fácil.",
+      audience: [
+        "Empresas que necesitan diseñar, implementar o hacer seguimiento a un sistema de gestión de la seguridad.",
+        "Empleadores que necesitan apoyo después de un accidente o incidente laboral.",
+        "Equipos que buscan capacitación en normas de seguridad, calidad y medio ambiente.",
+      ],
+      features: [
+        {
+          title: "Servicios de un vistazo",
+          description:
+            "Seis tarjetas presentan la asesoría, la investigación de accidentes, el seguimiento y las auditorías, la implementación, la capacitación y el diseño de sistemas, cada una con una lista breve de lo que incluye.",
+        },
+        {
+          title: "Banner rotativo",
+          description:
+            "Tres diapositivas presentan las principales líneas de trabajo: sistemas de gestión, investigación de accidentes y capacitaciones.",
+        },
+        {
+          title: "Solicitud de llamada",
+          description:
+            "Los visitantes dejan su nombre, celular y correo para pedir una llamada. Una suma sencilla ayuda a frenar el spam automático.",
+        },
+        {
+          title: "Presentación de la empresa",
+          description:
+            "Una descripción breve de la empresa junto a contadores de sus años en servicio y proyectos terminados.",
+        },
+        {
+          title: "Datos de contacto a la mano",
+          description:
+            "Los teléfonos y el correo aparecen en una barra en la parte superior de la página y de nuevo junto al formulario.",
+        },
+      ],
+      architecture: [
+        "Sitio en WordPress con la página diseñada en Divi.",
+        "Una página principal que va de la presentación a los servicios y al formulario de contacto.",
+        "CSS para la identidad visual azul y verde de la empresa.",
+        "Diseño adaptable, con un menú desplegable en teléfonos.",
+      ],
+      contributions: [
+        "Realización de todo el proyecto en solitario, desde las primeras conversaciones hasta el lanzamiento.",
+        "Conversaciones con las partes interesadas para conocer las necesidades de la empresa.",
+        "Creación de un prototipo y, después, diseño y desarrollo del sitio completo.",
+        "Organización de los servicios de la empresa en seis grupos fáciles de comparar.",
+        "Promoción del sitio en redes sociales.",
+      ],
+    },
+  },
   landmatch: {
     en: {
       summary:
@@ -433,10 +612,198 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "La primera versión se escribió a mano. Durante el último año hemos usado herramientas de programación con IA (Claude, GitHub Copilot y Gemini) para desarrollar la plataforma.",
     },
   },
+  acrilicol: {
+    en: {
+      summary:
+        "The website of Acrilicol, a supplier of acrylic sheets in Bogotá, Colombia, that ships across the country. I did the whole project on my own, from finding out what the business needed to design, development and promotion, and I keep improving it part-time. Behind the site, a Python service I built generates the company's invoices.",
+      facts: [
+        { label: "Role", value: "Full Stack Developer" },
+        { label: "Client", value: "Acrilicol" },
+        { label: "Period", value: "2019 – 2022 (freelance), 2024 – Present (part-time)" },
+        { label: "Status", value: "Live at acrilicol.com with my design" },
+        { label: "Site language", value: "Spanish" },
+        { label: "Source code", value: "Private" },
+      ],
+      problem:
+        "The price of an acrylic sheet depends on its type, thickness and size, so customers need a clear price list before they order. The business also has to answer them quickly and give them an invoice without preparing each one by hand. Acrilicol needed a simple site that brings in customers, and a tool that handles the paperwork behind each sale.",
+      audience: [
+        "Customers who buy acrylic sheets, and want to compare prices and order quickly.",
+        "Customers who need laser cutting or engraving.",
+        "The Acrilicol team, who prepare the invoices.",
+      ],
+      features: [
+        {
+          title: "Invoice generation",
+          description:
+            "A Python service creates each invoice as a PDF, ready to print or send by email. It is an internal tool, so it is not shown on the public site.",
+        },
+        {
+          title: "Price list",
+          description:
+            "Prices for each type of sheet, by thickness and size, are published on the home page, one click away from the first screen.",
+        },
+        {
+          title: "Orders by WhatsApp",
+          description:
+            "WhatsApp buttons in the menu, on the first screen and in a corner of the page open a chat with the message already started.",
+        },
+        {
+          title: "Call-back request",
+          description:
+            "Customers who prefer to talk leave their name and phone number in a short form.",
+        },
+        {
+          title: "Laser cutting and engraving",
+          description:
+            "A section of its own presents the laser service, with a work area of 130 by 250 cm.",
+        },
+      ],
+      architecture: [
+        "One-page WordPress site built with Divi.",
+        "Separate Python backend service for pricing calculations and for invoices as PDF, print and email.",
+        "MySQL database for product and pricing data.",
+        "Responsive layout for phones and computers.",
+        "Page caching, minified files and images that load only when they are needed.",
+      ],
+      contributions: [
+        "Did the whole project alone, from the first conversations to launch.",
+        "Spoke with the business to find out what it and its customers needed.",
+        "Built a prototype, then designed and developed the full website.",
+        "Built the Python service that generates the invoices.",
+        "Manage the MySQL database for products and prices.",
+        "Promoted the business on social media.",
+        "Keep upgrading the site and its tools. What I am most proud of is seeing customers arrive, and sales and production improve, with each upgrade.",
+      ],
+    },
+    fr: {
+      summary:
+        "Le site web d'Acrilicol, un fournisseur de feuilles d'acrylique de Bogotá, en Colombie, qui livre dans tout le pays. J'ai réalisé tout le projet seul, de l'analyse des besoins de l'entreprise à la conception, au développement et à la promotion, et je continue de l'améliorer à temps partiel. Derrière le site, un service Python que j'ai développé génère les factures de l'entreprise.",
+      facts: [
+        { label: "Rôle", value: "Développeur Full Stack" },
+        { label: "Client", value: "Acrilicol" },
+        { label: "Période", value: "2019 – 2022 (à la pige), 2024 – aujourd'hui (à temps partiel)" },
+        { label: "Statut", value: "En ligne sur acrilicol.com avec mon design" },
+        { label: "Langue du site", value: "Espagnol" },
+        { label: "Code source", value: "Privé" },
+      ],
+      problem:
+        "Le prix d'une feuille d'acrylique dépend de son type, de son épaisseur et de son format. Les clients ont donc besoin d'une liste de prix claire avant de commander. L'entreprise doit aussi leur répondre rapidement et leur remettre une facture sans préparer chacune à la main. Il fallait à Acrilicol un site simple qui attire des clients, et un outil qui s'occupe des documents derrière chaque vente.",
+      audience: [
+        "Les clients qui achètent des feuilles d'acrylique et veulent comparer les prix et commander rapidement.",
+        "Les clients qui ont besoin de découpe ou de gravure au laser.",
+        "L'équipe d'Acrilicol, qui prépare les factures.",
+      ],
+      features: [
+        {
+          title: "Génération de factures",
+          description:
+            "Un service Python crée chaque facture en PDF, prête à imprimer ou à envoyer par courriel. C'est un outil interne, il n'apparaît donc pas sur le site public.",
+        },
+        {
+          title: "Liste de prix",
+          description:
+            "Les prix de chaque type de feuille, selon l'épaisseur et le format, sont publiés sur la page d'accueil, à un clic du premier écran.",
+        },
+        {
+          title: "Commandes par WhatsApp",
+          description:
+            "Des boutons WhatsApp dans le menu, sur le premier écran et dans un coin de la page ouvrent une conversation avec un message déjà commencé.",
+        },
+        {
+          title: "Demande de rappel",
+          description:
+            "Les clients qui préfèrent parler laissent leur nom et leur numéro de téléphone dans un court formulaire.",
+        },
+        {
+          title: "Découpe et gravure au laser",
+          description:
+            "Une section distincte présente le service laser, avec une surface de travail de 130 sur 250 cm.",
+        },
+      ],
+      architecture: [
+        "Site WordPress d'une seule page, construit avec Divi.",
+        "Service Python séparé pour le calcul des prix et pour les factures en PDF, à imprimer ou à envoyer par courriel.",
+        "Base de données MySQL pour les produits et les prix.",
+        "Mise en page adaptée aux téléphones et aux ordinateurs.",
+        "Mise en cache des pages, fichiers minifiés et images chargées seulement au besoin.",
+      ],
+      contributions: [
+        "Réalisation de tout le projet seul, des premiers échanges à la mise en ligne.",
+        "Échanges avec l'entreprise pour cerner ses besoins et ceux de ses clients.",
+        "Création d'un prototype, puis conception et développement du site complet.",
+        "Développement du service Python qui génère les factures.",
+        "Gestion de la base de données MySQL des produits et des prix.",
+        "Promotion de l'entreprise sur les réseaux sociaux.",
+        "Amélioration continue du site et de ses outils. Ma plus grande fierté est de voir les clients arriver, et les ventes et la production s'améliorer, à chaque mise à niveau.",
+      ],
+    },
+    es: {
+      summary:
+        "El sitio web de Acrilicol, un proveedor de láminas de acrílico de Bogotá, Colombia, con envíos a todo el país. Hice todo el proyecto solo, desde conocer las necesidades del negocio hasta el diseño, el desarrollo y la promoción, y lo sigo mejorando a tiempo parcial. Detrás del sitio, un servicio en Python que desarrollé genera las facturas de la empresa.",
+      facts: [
+        { label: "Rol", value: "Desarrollador Full Stack" },
+        { label: "Cliente", value: "Acrilicol" },
+        { label: "Período", value: "2019 – 2022 (freelance), 2024 – presente (a tiempo parcial)" },
+        { label: "Estado", value: "En línea en acrilicol.com con mi diseño" },
+        { label: "Idioma del sitio", value: "Español" },
+        { label: "Código fuente", value: "Privado" },
+      ],
+      problem:
+        "El precio de una lámina de acrílico depende del tipo, el grosor y el tamaño, así que los clientes necesitan una lista de precios clara antes de hacer un pedido. El negocio también tiene que responderles rápido y entregarles una factura sin preparar cada una a mano. Acrilicol necesitaba un sitio sencillo que atrajera clientes y una herramienta que se encargara de los documentos detrás de cada venta.",
+      audience: [
+        "Clientes que compran láminas de acrílico y quieren comparar precios y hacer su pedido rápido.",
+        "Clientes que necesitan corte o grabado láser.",
+        "El equipo de Acrilicol, que prepara las facturas.",
+      ],
+      features: [
+        {
+          title: "Generación de facturas",
+          description:
+            "Un servicio en Python crea cada factura en PDF, lista para imprimir o enviar por correo. Es una herramienta interna, por eso no aparece en el sitio público.",
+        },
+        {
+          title: "Lista de precios",
+          description:
+            "Los precios de cada tipo de lámina, por grosor y tamaño, están publicados en la página de inicio, a un clic de la primera pantalla.",
+        },
+        {
+          title: "Pedidos por WhatsApp",
+          description:
+            "Los botones de WhatsApp en el menú, en la primera pantalla y en una esquina de la página abren un chat con el mensaje ya empezado.",
+        },
+        {
+          title: "Solicitud de llamada",
+          description:
+            "Los clientes que prefieren hablar dejan su nombre y su teléfono en un formulario corto.",
+        },
+        {
+          title: "Corte y grabado láser",
+          description:
+            "Una sección propia presenta el servicio láser, con un área de trabajo de 130 por 250 cm.",
+        },
+      ],
+      architecture: [
+        "Sitio en WordPress de una sola página, construido con Divi.",
+        "Servicio independiente en Python para el cálculo de precios y para las facturas en PDF, impresas o por correo.",
+        "Base de datos MySQL para los productos y los precios.",
+        "Diseño adaptable a teléfonos y computadores.",
+        "Caché de páginas, archivos minificados e imágenes que se cargan solo cuando se necesitan.",
+      ],
+      contributions: [
+        "Realización de todo el proyecto en solitario, desde las primeras conversaciones hasta el lanzamiento.",
+        "Conversaciones con el negocio para conocer sus necesidades y las de sus clientes.",
+        "Creación de un prototipo y, después, diseño y desarrollo del sitio completo.",
+        "Desarrollo del servicio en Python que genera las facturas.",
+        "Administración de la base de datos MySQL de productos y precios.",
+        "Promoción del negocio en redes sociales.",
+        "Mejora continua del sitio y de sus herramientas. Lo que más me enorgullece es ver que llegan clientes y que las ventas y la producción mejoran con cada actualización.",
+      ],
+    },
+  },
   liceocervantes: {
     en: {
       summary:
-        "The website of Liceo de Cervantes Norte, a bilingual school in Bogotá, Colombia. I did the whole project on my own, from talking with stakeholders to design, development and promotion, and maintained the site for six years. It reached more than 10,000 visitors a month.",
+        "The website of Liceo de Cervantes Norte, a bilingual school in Bogotá, Colombia. I designed, built and promoted it, starting from conversations with stakeholders, and maintained it for six years. The school's design department provided the images and videos, and the admissions department and the Rector provided the text. The site reached more than 10,000 visitors a month.",
       facts: [
         { label: "Role", value: "IT Senior Technician & Web Developer" },
         { label: "Organization", value: "Liceo de Cervantes Norte" },
@@ -492,9 +859,10 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Links to the school's separate academic platform, which also hosts the suggestions form.",
       ],
       contributions: [
-        "Did the whole project alone, from the first conversations to launch.",
+        "Took the website from the first conversations to launch, as its only web designer and developer.",
         "Spoke with stakeholders to find out what the school and its families needed.",
         "Built a prototype, then designed and developed the full website.",
+        "Worked with the design department, which provided the images and videos, and with the admissions department and the Rector, who provided the text.",
         "Maintained the site for six years. The current site still uses my original design, with newer information added by the school.",
         "Promoted the school on social media, where engagement grew by 50%.",
         "Helped increase student admissions by 20% through the school's digital presence.",
@@ -503,7 +871,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
     },
     fr: {
       summary:
-        "Le site web du Liceo de Cervantes Norte, une école bilingue de Bogotá, en Colombie. J'ai réalisé tout le projet seul, des échanges avec les parties prenantes à la conception, au développement et à la promotion, puis j'ai entretenu le site pendant six ans. Il a dépassé les 10 000 visiteurs par mois.",
+        "Le site web du Liceo de Cervantes Norte, une école bilingue de Bogotá, en Colombie. Je l'ai conçu, développé et promu, à partir d'échanges avec les parties prenantes, puis je l'ai entretenu pendant six ans. Le service de design de l'école a fourni les images et les vidéos, et le service des admissions et le recteur ont fourni les textes. Le site a dépassé les 10 000 visiteurs par mois.",
       facts: [
         { label: "Rôle", value: "Technicien informatique principal et développeur web" },
         { label: "Organisation", value: "Liceo de Cervantes Norte" },
@@ -559,9 +927,10 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Liens vers la plateforme scolaire séparée de l'école, qui héberge aussi le formulaire de suggestions.",
       ],
       contributions: [
-        "Réalisation de tout le projet seul, des premiers échanges à la mise en ligne.",
+        "Réalisation du site, des premiers échanges à la mise en ligne, comme seul concepteur web et développeur.",
         "Échanges avec les parties prenantes pour cerner les besoins de l'école et des familles.",
         "Création d'un prototype, puis conception et développement du site complet.",
+        "Collaboration avec le service de design, qui a fourni les images et les vidéos, ainsi qu'avec le service des admissions et le recteur, qui ont fourni les textes.",
         "Entretien du site pendant six ans. Le site actuel conserve mon design original, avec des renseignements plus récents ajoutés par l'école.",
         "Promotion de l'école sur les réseaux sociaux, où l'engagement a augmenté de 50 %.",
         "Contribution à une hausse de 20 % des admissions grâce à la présence numérique de l'école.",
@@ -570,7 +939,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
     },
     es: {
       summary:
-        "El sitio web del Liceo de Cervantes Norte, un colegio bilingüe de Bogotá, Colombia. Hice todo el proyecto solo, desde las conversaciones con las partes interesadas hasta el diseño, el desarrollo y la promoción, y mantuve el sitio durante seis años. Superó los 10.000 visitantes al mes.",
+        "El sitio web del Liceo de Cervantes Norte, un colegio bilingüe de Bogotá, Colombia. Lo diseñé, desarrollé y promocioné a partir de conversaciones con las partes interesadas, y lo mantuve durante seis años. El departamento de diseño del colegio aportó las imágenes y los videos, y el departamento de admisiones y el rector aportaron los textos. El sitio superó los 10.000 visitantes al mes.",
       facts: [
         { label: "Rol", value: "Técnico sénior de TI y desarrollador web" },
         { label: "Organización", value: "Liceo de Cervantes Norte" },
@@ -626,13 +995,214 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Enlaces a la plataforma académica independiente del colegio, que también aloja el buzón de sugerencias.",
       ],
       contributions: [
-        "Realización de todo el proyecto en solitario, desde las primeras conversaciones hasta el lanzamiento.",
+        "Realización del sitio, desde las primeras conversaciones hasta el lanzamiento, como único diseñador web y desarrollador.",
         "Conversaciones con las partes interesadas para conocer las necesidades del colegio y de las familias.",
         "Creación de un prototipo y, después, diseño y desarrollo del sitio completo.",
+        "Trabajo con el departamento de diseño, que aportó las imágenes y los videos, y con el departamento de admisiones y el rector, que aportaron los textos.",
         "Mantenimiento del sitio durante seis años. El sitio actual conserva mi diseño original, con información más reciente añadida por el colegio.",
         "Promoción del colegio en redes sociales, donde la interacción aumentó un 50 %.",
         "Contribución a un aumento del 20 % en las admisiones gracias a la presencia digital del colegio.",
         "Administración de la infraestructura de TI de todo el colegio, además del sitio.",
+      ],
+    },
+  },
+  tuwatch: {
+    en: {
+      summary:
+        "TuWatch.co is an online watch store in Bogotá, Colombia, selling watches, smartwatches and spare straps. I did the whole project on my own, from talking with stakeholders to design, development and promotion. The social media campaign I launched helped sales grow to 60,000 CAD a year.",
+      facts: [
+        { label: "Role", value: "Full Stack Developer (freelance)" },
+        { label: "Client", value: "TuWatch.co, Bogotá, Colombia" },
+        { label: "Period", value: "2019 – 2022" },
+        { label: "Status", value: "Live with my design" },
+        { label: "Site language", value: "Spanish" },
+        { label: "Platform", value: "WordPress and WooCommerce" },
+      ],
+      problem:
+        "Buying a watch online from a small store takes trust. Shoppers cannot try the watch on, and many would rather not pay before it arrives. The store had to show each product in detail, make delivery and warranty terms clear, and keep a real person within reach.",
+      audience: [
+        "Shoppers in Bogotá, who can order online and pay when the watch arrives.",
+        "Shoppers in other Colombian cities, who pay in advance and get free shipping.",
+        "Watch owners, who need a spare strap for a model they already have.",
+      ],
+      features: [
+        {
+          title: "Catalogue by gender and type",
+          description:
+            "Menus lead to men's and women's watches and to types such as quartz, smartwatch, sport and automatic, with a separate section for spare parts.",
+        },
+        {
+          title: "Detailed product pages",
+          description:
+            "Each watch has a photo gallery, functions, materials, dimensions and warranty terms, and several also have videos.",
+        },
+        {
+          title: "Guided purchase",
+          description:
+            "The product page asks the shopper to choose a colour first, then add the watch to the cart. The cart is the first of two steps to place the order.",
+        },
+        {
+          title: "Cash on delivery",
+          description:
+            "Banners on the home, category and product pages explain that orders in Bogotá can be paid on arrival, with free prepaid shipping to other cities.",
+        },
+        {
+          title: "Warranty and returns",
+          description:
+            "A three-month warranty is shown on the home page and on watch pages, with a full policy for exchanges and returns.",
+        },
+        {
+          title: "Help on WhatsApp",
+          description:
+            "A WhatsApp button stays on screen while people browse, and the footer links to the store's social networks.",
+        },
+      ],
+      architecture: [
+        "WordPress site with page layouts built in Divi.",
+        "WooCommerce for the products, categories, colour options and cart.",
+        "JavaScript and jQuery on the front end.",
+        "MySQL database behind the store.",
+        "Responsive layouts for phones, tablets and computers.",
+        "Google Site Kit and Tag Manager to measure visits.",
+      ],
+      contributions: [
+        "Did the whole project alone, from the first conversations to launch.",
+        "Spoke with stakeholders to find out what the store and its customers needed.",
+        "Built a prototype, then designed the store that is still online today.",
+        "Developed the front end and the back end, and managed the database.",
+        "Promoted the store with a social media campaign that helped sales grow to 60,000 CAD a year.",
+      ],
+    },
+    fr: {
+      summary:
+        "TuWatch.co est une boutique en ligne de Bogotá, en Colombie, qui vend des montres, des montres intelligentes et des bracelets de rechange. J'ai réalisé tout le projet seul, des échanges avec les parties prenantes à la conception, au développement et à la promotion. La campagne que j'ai lancée sur les réseaux sociaux a aidé les ventes à atteindre 60 000 CAD par an.",
+      facts: [
+        { label: "Rôle", value: "Développeur Full Stack (pigiste)" },
+        { label: "Client", value: "TuWatch.co, Bogotá, Colombie" },
+        { label: "Période", value: "2019 – 2022" },
+        { label: "Statut", value: "En ligne avec mon design" },
+        { label: "Langue du site", value: "Espagnol" },
+        { label: "Plateforme", value: "WordPress et WooCommerce" },
+      ],
+      problem:
+        "Acheter une montre en ligne dans une petite boutique demande de la confiance. On ne peut pas l'essayer, et beaucoup de gens préfèrent ne pas payer avant de la recevoir. La boutique devait présenter chaque produit en détail, expliquer clairement la livraison et la garantie, et permettre de joindre facilement une vraie personne.",
+      audience: [
+        "Les clients de Bogotá, qui peuvent commander en ligne et payer à la réception de la montre.",
+        "Les clients des autres villes de Colombie, qui paient d'avance et profitent de la livraison gratuite.",
+        "Les personnes qui ont déjà une montre et cherchent un bracelet de rechange pour leur modèle.",
+      ],
+      features: [
+        {
+          title: "Catalogue par genre et par type",
+          description:
+            "Les menus mènent aux montres pour hommes et pour femmes et à des types comme quartz, intelligente, sport et automatique, avec une section distincte pour les pièces de rechange.",
+        },
+        {
+          title: "Pages de produit détaillées",
+          description:
+            "Chaque montre a une galerie de photos, ses fonctions, ses matériaux, ses dimensions et les conditions de garantie. Plusieurs ont aussi des vidéos.",
+        },
+        {
+          title: "Achat guidé",
+          description:
+            "La page de produit invite d'abord à choisir une couleur, puis à ajouter la montre au panier. Le panier est la première des deux étapes de la commande.",
+        },
+        {
+          title: "Paiement à la livraison",
+          description:
+            "Des bannières sur la page d'accueil et les pages de catégorie et de produit expliquent que les commandes à Bogotá peuvent être payées à la réception, et que la livraison prépayée est gratuite dans les autres villes.",
+        },
+        {
+          title: "Garantie et retours",
+          description:
+            "Une garantie de trois mois est affichée sur la page d'accueil et les pages des montres, avec une politique complète d'échange et de retour.",
+        },
+        {
+          title: "Aide sur WhatsApp",
+          description:
+            "Un bouton WhatsApp reste visible pendant la navigation, et le pied de page renvoie aux réseaux sociaux de la boutique.",
+        },
+      ],
+      architecture: [
+        "Site WordPress dont les pages sont mises en forme avec Divi.",
+        "WooCommerce pour les produits, les catégories, les choix de couleur et le panier.",
+        "JavaScript et jQuery côté client.",
+        "Base de données MySQL derrière la boutique.",
+        "Mises en page adaptées aux téléphones, aux tablettes et aux ordinateurs.",
+        "Google Site Kit et Tag Manager pour mesurer les visites.",
+      ],
+      contributions: [
+        "Réalisation de tout le projet seul, des premiers échanges à la mise en ligne.",
+        "Échanges avec les parties prenantes pour cerner les besoins de la boutique et de ses clients.",
+        "Création d'un prototype, puis conception de la boutique encore en ligne aujourd'hui.",
+        "Développement du frontend et du backend, et gestion de la base de données.",
+        "Promotion de la boutique par une campagne sur les réseaux sociaux qui a aidé les ventes à atteindre 60 000 CAD par an.",
+      ],
+    },
+    es: {
+      summary:
+        "TuWatch.co es una tienda en línea de Bogotá, Colombia, que vende relojes, smartwatches y pulsos de repuesto. Hice todo el proyecto solo, desde las conversaciones con las partes interesadas hasta el diseño, el desarrollo y la promoción. La campaña que lancé en redes sociales ayudó a que las ventas llegaran a 60.000 CAD al año.",
+      facts: [
+        { label: "Rol", value: "Desarrollador Full Stack (freelance)" },
+        { label: "Cliente", value: "TuWatch.co, Bogotá, Colombia" },
+        { label: "Período", value: "2019 – 2022" },
+        { label: "Estado", value: "En línea con mi diseño" },
+        { label: "Idioma del sitio", value: "Español" },
+        { label: "Plataforma", value: "WordPress y WooCommerce" },
+      ],
+      problem:
+        "Comprar un reloj en línea en una tienda pequeña requiere confianza. El cliente no puede probárselo y muchas personas prefieren no pagar antes de recibirlo. La tienda debía mostrar cada producto en detalle, explicar con claridad el envío y la garantía, y ofrecer una forma fácil de hablar con una persona real.",
+      audience: [
+        "Clientes de Bogotá, que pueden pedir en línea y pagar al recibir el reloj.",
+        "Clientes de otras ciudades de Colombia, que pagan por adelantado y tienen envío gratis.",
+        "Personas que ya tienen un reloj y necesitan un pulso de repuesto para su modelo.",
+      ],
+      features: [
+        {
+          title: "Catálogo por género y tipo",
+          description:
+            "Los menús llevan a relojes para hombre y mujer y a tipos como quartz, smartwatch, deportivo y automático, con una sección aparte para repuestos.",
+        },
+        {
+          title: "Páginas de producto detalladas",
+          description:
+            "Cada reloj tiene galería de fotos, funciones, materiales, dimensiones y condiciones de garantía, y varios también tienen videos.",
+        },
+        {
+          title: "Compra guiada",
+          description:
+            "La página de producto pide primero elegir un color y luego añadir el reloj al carrito. El carrito es el primero de los dos pasos para hacer el pedido.",
+        },
+        {
+          title: "Pago contra entrega",
+          description:
+            "Los avisos en la página de inicio y en las de categoría y producto explican que los pedidos en Bogotá se pueden pagar al recibirlos, y que el envío a otras ciudades es gratis con pago previo.",
+        },
+        {
+          title: "Garantía y devoluciones",
+          description:
+            "La garantía de tres meses aparece en la página de inicio y en las páginas de los relojes, con una política completa de cambios y devoluciones.",
+        },
+        {
+          title: "Atención por WhatsApp",
+          description:
+            "Un botón de WhatsApp permanece visible durante la navegación, y el pie de página enlaza a las redes sociales de la tienda.",
+        },
+      ],
+      architecture: [
+        "Sitio en WordPress con páginas diseñadas en Divi.",
+        "WooCommerce para los productos, las categorías, las opciones de color y el carrito.",
+        "JavaScript y jQuery en el frontend.",
+        "Base de datos MySQL detrás de la tienda.",
+        "Diseño adaptable a teléfonos, tabletas y computadores.",
+        "Google Site Kit y Tag Manager para medir las visitas.",
+      ],
+      contributions: [
+        "Realización de todo el proyecto en solitario, desde las primeras conversaciones hasta el lanzamiento.",
+        "Conversaciones con las partes interesadas para conocer las necesidades de la tienda y de sus clientes.",
+        "Creación de un prototipo y, después, diseño de la tienda que sigue en línea hoy.",
+        "Desarrollo del frontend y el backend, y administración de la base de datos.",
+        "Promoción de la tienda con una campaña en redes sociales que ayudó a que las ventas llegaran a 60.000 CAD al año.",
       ],
     },
   },

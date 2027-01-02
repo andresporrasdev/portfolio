@@ -35,10 +35,10 @@ export const timeline: TimelineMilestone[] = [
     year: "2019-2022",
     title: "Freelance Full Stack Developer",
     description:
-      "Launched freelance career building custom websites and web applications for diverse clients. Delivered e-commerce platforms, corporate sites, and custom backend solutions.",
+      "Launched freelance career building custom websites and web applications for clients such as Acrilicol, Tuwatch, Seguridad Laboral Nasbec and YB Publicidad. Delivered e-commerce platforms, corporate sites, and custom backend solutions.",
     type: "work",
     location: "Colombia",
-    projects: ["tuwatch", "seguridad-laboral-nasbec", "acrilicol"],
+    projects: ["tuwatch", "seguridad-laboral-nasbec", "yb-publicidad", "acrilicol"],
   },
   {
     year: "2023",
@@ -62,7 +62,7 @@ export const timeline: TimelineMilestone[] = [
     year: "2024",
     title: "Charity Portal & Continued Growth",
     description:
-      "Developed the Charity Portal with MERN stack, JWT authentication, and Eventbrite API integration. Continued part-time work with Acrilicol on backend services.",
+      "Developed the Charity Portal from June to August with the MERN stack, JWT authentication, and Eventbrite API integration. In September, returned to Acrilicol part-time, where I still work on backend services and maintenance.",
     type: "project",
     location: "Ontario, Canada",
     projects: ["charity-portal", "acrilicol"],
