@@ -269,7 +269,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
   liceocervantes: {
     en: {
       summary:
-        "The website of Liceo de Cervantes Norte, a bilingual school in Bogotá, Colombia. I did the whole project on my own, from talking with stakeholders to design, development and promotion, and maintained the site for six years. It reached more than 10,000 visitors a month.",
+        "The website of Liceo de Cervantes Norte, a bilingual school in Bogotá, Colombia. I designed, built and promoted it, starting from conversations with stakeholders, and maintained it for six years. The school's design department provided the images and videos, and the admissions department and the Rector provided the text. The site reached more than 10,000 visitors a month.",
       facts: [
         { label: "Role", value: "IT Senior Technician & Web Developer" },
         { label: "Organization", value: "Liceo de Cervantes Norte" },
@@ -325,9 +325,10 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Links to the school's separate academic platform, which also hosts the suggestions form.",
       ],
       contributions: [
-        "Did the whole project alone, from the first conversations to launch.",
+        "Took the website from the first conversations to launch, as its only web designer and developer.",
         "Spoke with stakeholders to find out what the school and its families needed.",
         "Built a prototype, then designed and developed the full website.",
+        "Worked with the design department, which provided the images and videos, and with the admissions department and the Rector, who provided the text.",
         "Maintained the site for six years. The current site still uses my original design, with newer information added by the school.",
         "Promoted the school on social media, where engagement grew by 50%.",
         "Helped increase student admissions by 20% through the school's digital presence.",
@@ -336,7 +337,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
     },
     fr: {
       summary:
-        "Le site web du Liceo de Cervantes Norte, une école bilingue de Bogotá, en Colombie. J'ai réalisé tout le projet seul, des échanges avec les parties prenantes à la conception, au développement et à la promotion, puis j'ai entretenu le site pendant six ans. Il a dépassé les 10 000 visiteurs par mois.",
+        "Le site web du Liceo de Cervantes Norte, une école bilingue de Bogotá, en Colombie. Je l'ai conçu, développé et promu, à partir d'échanges avec les parties prenantes, puis je l'ai entretenu pendant six ans. Le service de design de l'école a fourni les images et les vidéos, et le service des admissions et le recteur ont fourni les textes. Le site a dépassé les 10 000 visiteurs par mois.",
       facts: [
         { label: "Rôle", value: "Technicien informatique principal et développeur web" },
         { label: "Organisation", value: "Liceo de Cervantes Norte" },
@@ -392,9 +393,10 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Liens vers la plateforme scolaire séparée de l'école, qui héberge aussi le formulaire de suggestions.",
       ],
       contributions: [
-        "Réalisation de tout le projet seul, des premiers échanges à la mise en ligne.",
+        "Réalisation du site, des premiers échanges à la mise en ligne, comme seul concepteur web et développeur.",
         "Échanges avec les parties prenantes pour cerner les besoins de l'école et des familles.",
         "Création d'un prototype, puis conception et développement du site complet.",
+        "Collaboration avec le service de design, qui a fourni les images et les vidéos, ainsi qu'avec le service des admissions et le recteur, qui ont fourni les textes.",
         "Entretien du site pendant six ans. Le site actuel conserve mon design original, avec des renseignements plus récents ajoutés par l'école.",
         "Promotion de l'école sur les réseaux sociaux, où l'engagement a augmenté de 50 %.",
         "Contribution à une hausse de 20 % des admissions grâce à la présence numérique de l'école.",
@@ -403,7 +405,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
     },
     es: {
       summary:
-        "El sitio web del Liceo de Cervantes Norte, un colegio bilingüe de Bogotá, Colombia. Hice todo el proyecto solo, desde las conversaciones con las partes interesadas hasta el diseño, el desarrollo y la promoción, y mantuve el sitio durante seis años. Superó los 10.000 visitantes al mes.",
+        "El sitio web del Liceo de Cervantes Norte, un colegio bilingüe de Bogotá, Colombia. Lo diseñé, desarrollé y promocioné a partir de conversaciones con las partes interesadas, y lo mantuve durante seis años. El departamento de diseño del colegio aportó las imágenes y los videos, y el departamento de admisiones y el rector aportaron los textos. El sitio superó los 10.000 visitantes al mes.",
       facts: [
         { label: "Rol", value: "Técnico sénior de TI y desarrollador web" },
         { label: "Organización", value: "Liceo de Cervantes Norte" },
@@ -459,9 +461,10 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
         "Enlaces a la plataforma académica independiente del colegio, que también aloja el buzón de sugerencias.",
       ],
       contributions: [
-        "Realización de todo el proyecto en solitario, desde las primeras conversaciones hasta el lanzamiento.",
+        "Realización del sitio, desde las primeras conversaciones hasta el lanzamiento, como único diseñador web y desarrollador.",
         "Conversaciones con las partes interesadas para conocer las necesidades del colegio y de las familias.",
         "Creación de un prototipo y, después, diseño y desarrollo del sitio completo.",
+        "Trabajo con el departamento de diseño, que aportó las imágenes y los videos, y con el departamento de admisiones y el rector, que aportaron los textos.",
         "Mantenimiento del sitio durante seis años. El sitio actual conserva mi diseño original, con información más reciente añadida por el colegio.",
         "Promoción del colegio en redes sociales, donde la interacción aumentó un 50 %.",
         "Contribución a un aumento del 20 % en las admisiones gracias a la presencia digital del colegio.",
