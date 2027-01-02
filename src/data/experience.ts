@@ -23,7 +23,7 @@ export const experiences: Experience[] = [
     period: "2024 - Present",
     location: "Remote",
     description:
-      "Maintaining and enhancing an acrylic sheet pricing platform with Python backend for invoice generation.",
+      "Maintaining and enhancing an acrylic sheet pricing platform with Python backend for invoice generation, after first working with Acrilicol as a freelancer from 2019 to 2022.",
     achievements: [
       "Built Python backend service for PDF invoice generation",
       "Maintained WordPress frontend with custom pricing logic",
