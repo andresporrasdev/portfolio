@@ -23,7 +23,7 @@ export const projects: Project[] = [
     slug: "liceocervantes",
     title: "liceocervantes.edu.co",
     description:
-      "Bilingual school website in Colombia with 10,000+ monthly visitors. I did the whole project alone: stakeholder needs, prototype, design, development and social media promotion, plus six years of maintenance. Built with WordPress and Elementor.",
+      "Bilingual school website in Colombia with 10,000+ monthly visitors. I designed, built and promoted it, from stakeholder needs and prototype to launch, and maintained it for six years. The school's teams provided the images, videos and text. Built with WordPress and Elementor.",
     techStack: ["WordPress", "Elementor", "PHP", "MySQL", "CSS"],
     screenshots: [
       "/images/projects/liceocervantes-1.jpg",
