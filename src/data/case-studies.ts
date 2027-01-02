@@ -6,6 +6,173 @@ import type { CaseStudy, Locale } from "@/types";
  * "contributions" lists only what Andres personally worked on.
  */
 export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
+  "yb-publicidad": {
+    en: {
+      summary:
+        "The website of YB Publicidad, a company in Bogotá, Colombia, that designs, produces and installs advertising material. I did the whole project on my own, from talking with stakeholders to design, development and promotion, and also built a Node.js intranet for its customers and employees.",
+      facts: [
+        { label: "Role", value: "Full Stack Developer (freelance)" },
+        { label: "Client", value: "YB Publicidad" },
+        { label: "Period", value: "Freelance work, 2019 – 2022" },
+        { label: "Status", value: "Live with my design" },
+        { label: "Site language", value: "Spanish" },
+        { label: "Platform", value: "WordPress, with a Node.js intranet" },
+      ],
+      problem:
+        "YB Publicidad makes many different products, from safety signs and storefront signs to vinyl, trophies and business cards. Customers need to see quickly whether the company makes what they want, and have an easy way to ask for a quote. Behind the site, the team also needed a way to organize the work that comes in.",
+      audience: [
+        "Businesses and residential complexes that need signs, vinyl or promotional material.",
+        "Customers who would rather talk to an advisor before they order.",
+        "Employees, who used the intranet to manage their work.",
+      ],
+      features: [
+        {
+          title: "Home page built to win customers",
+          description:
+            "Presents the services, the company's experience and its clients on one page, with contact buttons along the way.",
+        },
+        {
+          title: "A page for each product line",
+          description:
+            "Safety signage, vinyl, storefront signs and promotional items each have their own page with the reasons to choose the company and photos of finished work.",
+        },
+        {
+          title: "Call-back request",
+          description:
+            "A short form asks for a name, email and phone number so an advisor can call. It explains how the data is used and links to the privacy policy.",
+        },
+        {
+          title: "Direct contact channels",
+          description:
+            "WhatsApp opens with a message already started, next to email and a link to the shop's location on Google Maps.",
+        },
+      ],
+      architecture: [
+        "WordPress site with page layouts built in Divi.",
+        "A shared page structure for the four product lines, so they look and work the same way.",
+        "Google reCAPTCHA on the site to protect the contact form from spam.",
+        "Google Analytics to measure visits.",
+        "An intranet with a Node.js back end, separate from the public site.",
+      ],
+      contributions: [
+        "Did the whole project alone, from the first conversations to launch.",
+        "Spoke with stakeholders to find out what the company and its customers needed.",
+        "Built a prototype, then designed and developed the full website.",
+        "Built the Node.js intranet for customers and employees, with a task queue and work management.",
+        "Produced advertising campaigns on Facebook, Google and TikTok, with up to 125K views.",
+      ],
+    },
+    fr: {
+      summary:
+        "Le site web de YB Publicidad, une entreprise de Bogotá, en Colombie, qui conçoit, produit et installe du matériel publicitaire. J'ai réalisé tout le projet seul, des échanges avec les parties prenantes à la conception, au développement et à la promotion, et j'ai aussi créé un intranet en Node.js pour ses clients et ses employés.",
+      facts: [
+        { label: "Rôle", value: "Développeur Full Stack (pigiste)" },
+        { label: "Client", value: "YB Publicidad" },
+        { label: "Période", value: "Travail à la pige, 2019 – 2022" },
+        { label: "Statut", value: "En ligne avec mon design" },
+        { label: "Langue du site", value: "Espagnol" },
+        { label: "Plateforme", value: "WordPress, avec un intranet en Node.js" },
+      ],
+      problem:
+        "YB Publicidad fabrique des produits très variés, des panneaux de sécurité et des enseignes aux vinyles, aux trophées et aux cartes professionnelles. Les clients doivent voir rapidement si l'entreprise fait ce qu'ils cherchent et pouvoir demander facilement une soumission. En coulisses, l'équipe avait aussi besoin d'un moyen d'organiser le travail reçu.",
+      audience: [
+        "Les entreprises et les ensembles résidentiels qui ont besoin de panneaux, de vinyles ou d'articles promotionnels.",
+        "Les clients qui préfèrent parler à un conseiller avant de commander.",
+        "Les employés, qui utilisaient l'intranet pour gérer leur travail.",
+      ],
+      features: [
+        {
+          title: "Page d'accueil conçue pour attirer des clients",
+          description:
+            "Présente les services, l'expérience de l'entreprise et ses clients sur une seule page, avec des boutons de contact tout au long du parcours.",
+        },
+        {
+          title: "Une page par gamme de produits",
+          description:
+            "La signalisation, les vinyles, les enseignes et les articles promotionnels ont chacun leur page, avec les raisons de choisir l'entreprise et des photos de travaux réalisés.",
+        },
+        {
+          title: "Demande de rappel",
+          description:
+            "Un court formulaire demande un nom, un courriel et un numéro de téléphone pour qu'un conseiller rappelle. Il explique l'utilisation des données et renvoie à la politique de confidentialité.",
+        },
+        {
+          title: "Moyens de contact directs",
+          description:
+            "WhatsApp s'ouvre avec un message déjà commencé, à côté du courriel et d'un lien vers l'emplacement de l'atelier sur Google Maps.",
+        },
+      ],
+      architecture: [
+        "Site WordPress dont les pages sont mises en forme avec Divi.",
+        "Une structure de page commune aux quatre gammes de produits, pour une présentation et un fonctionnement uniformes.",
+        "Google reCAPTCHA sur le site pour protéger le formulaire de contact contre les pourriels.",
+        "Google Analytics pour mesurer les visites.",
+        "Un intranet avec un serveur Node.js, séparé du site public.",
+      ],
+      contributions: [
+        "Réalisation de tout le projet seul, des premiers échanges à la mise en ligne.",
+        "Échanges avec les parties prenantes pour cerner les besoins de l'entreprise et de ses clients.",
+        "Création d'un prototype, puis conception et développement du site complet.",
+        "Création de l'intranet en Node.js pour les clients et les employés, avec une file de tâches et la gestion du travail.",
+        "Production de campagnes publicitaires sur Facebook, Google et TikTok, avec jusqu'à 125 000 vues.",
+      ],
+    },
+    es: {
+      summary:
+        "El sitio web de YB Publicidad, una empresa de Bogotá, Colombia, que diseña, produce e instala material publicitario. Hice todo el proyecto solo, desde las conversaciones con las partes interesadas hasta el diseño, el desarrollo y la promoción, y también creé una intranet en Node.js para sus clientes y empleados.",
+      facts: [
+        { label: "Rol", value: "Desarrollador Full Stack (independiente)" },
+        { label: "Cliente", value: "YB Publicidad" },
+        { label: "Período", value: "Trabajo independiente, 2019 – 2022" },
+        { label: "Estado", value: "En línea con mi diseño" },
+        { label: "Idioma del sitio", value: "Español" },
+        { label: "Plataforma", value: "WordPress, con una intranet en Node.js" },
+      ],
+      problem:
+        "YB Publicidad fabrica productos muy distintos, desde señalización y avisos hasta vinilos, trofeos y tarjetas de presentación. Los clientes necesitan ver rápido si la empresa hace lo que buscan y tener una forma sencilla de pedir una cotización. Detrás del sitio, el equipo también necesitaba una manera de organizar el trabajo que llega.",
+      audience: [
+        "Empresas, negocios y conjuntos residenciales que necesitan señalización, vinilos o material promocional.",
+        "Clientes que prefieren hablar con un asesor antes de hacer un pedido.",
+        "Empleados, que usaban la intranet para gestionar su trabajo.",
+      ],
+      features: [
+        {
+          title: "Página de inicio pensada para captar clientes",
+          description:
+            "Presenta los servicios, la experiencia de la empresa y sus clientes en una sola página, con botones de contacto a lo largo del recorrido.",
+        },
+        {
+          title: "Una página para cada línea de productos",
+          description:
+            "Señalización, vinilos, avisos y publicitarios tienen su propia página, con las razones para elegir la empresa y fotos de trabajos terminados.",
+        },
+        {
+          title: "Solicitud de llamada",
+          description:
+            "Un formulario corto pide nombre, correo y teléfono para que un asesor llame. Explica el uso de los datos y enlaza a la política de privacidad.",
+        },
+        {
+          title: "Canales de contacto directo",
+          description:
+            "WhatsApp se abre con un mensaje ya iniciado, junto al correo y un enlace a la ubicación del local en Google Maps.",
+        },
+      ],
+      architecture: [
+        "Sitio en WordPress con páginas diseñadas en Divi.",
+        "Una estructura de página común para las cuatro líneas de productos, para que se vean y funcionen igual.",
+        "Google reCAPTCHA en el sitio para proteger el formulario de contacto contra el spam.",
+        "Google Analytics para medir las visitas.",
+        "Una intranet con backend en Node.js, separada del sitio público.",
+      ],
+      contributions: [
+        "Realización de todo el proyecto en solitario, desde las primeras conversaciones hasta el lanzamiento.",
+        "Conversaciones con las partes interesadas para conocer las necesidades de la empresa y de sus clientes.",
+        "Creación de un prototipo y, después, diseño y desarrollo del sitio completo.",
+        "Creación de la intranet en Node.js para clientes y empleados, con cola de tareas y gestión del trabajo.",
+        "Producción de campañas publicitarias en Facebook, Google y TikTok, con hasta 125.000 visualizaciones.",
+      ],
+    },
+  },
   "seguridad-laboral-nasbec": {
     en: {
       summary:

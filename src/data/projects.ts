@@ -128,9 +128,15 @@ export const projects: Project[] = [
     slug: "yb-publicidad",
     title: "YbPublicidad.com",
     description:
-      "Landing page for customer acquisition plus a Node.js intranet backend for customers and employees featuring task queue and work management. Produced advertising campaigns (Facebook Ads, Google Ads, TikTok Ads) achieving views up to 125K.",
-    techStack: ["WordPress", "Node.js", "JavaScript", "MySQL"],
-    screenshots: ["/images/projects/ybpublicidad-1.png"],
+      "Website for a Bogotá company that designs, produces and installs advertising material, plus a Node.js intranet with a task queue for customers and employees. I did the whole project alone, including ad campaigns with up to 125K views.",
+    techStack: ["WordPress", "Divi", "Node.js", "JavaScript", "MySQL"],
+    screenshots: [
+      "/images/projects/ybpublicidad-1.jpg",
+      "/images/projects/ybpublicidad-2.jpg",
+      "/images/projects/ybpublicidad-3.jpg",
+      "/images/projects/ybpublicidad-4.jpg",
+      "/images/projects/ybpublicidad-5.jpg",
+    ],
     liveUrl: "https://ybpublicidad.com",
     featured: false,
     category: "WordPress/CMS",
