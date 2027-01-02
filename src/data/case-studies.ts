@@ -273,7 +273,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       facts: [
         { label: "Role", value: "Full Stack Developer" },
         { label: "Client", value: "Acrilicol" },
-        { label: "Period", value: "Freelance at first, part-time since 2024" },
+        { label: "Period", value: "2019 – 2022 (freelance), 2024 – Present (part-time)" },
         { label: "Status", value: "Live at acrilicol.com with my design" },
         { label: "Site language", value: "Spanish" },
         { label: "Source code", value: "Private" },
@@ -335,7 +335,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       facts: [
         { label: "Rôle", value: "Développeur Full Stack" },
         { label: "Client", value: "Acrilicol" },
-        { label: "Période", value: "D'abord à la pige, à temps partiel depuis 2024" },
+        { label: "Période", value: "2019 – 2022 (à la pige), 2024 – aujourd'hui (à temps partiel)" },
         { label: "Statut", value: "En ligne sur acrilicol.com avec mon design" },
         { label: "Langue du site", value: "Espagnol" },
         { label: "Code source", value: "Privé" },
@@ -397,7 +397,7 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       facts: [
         { label: "Rol", value: "Desarrollador Full Stack" },
         { label: "Cliente", value: "Acrilicol" },
-        { label: "Período", value: "Primero como freelance, a tiempo parcial desde 2024" },
+        { label: "Período", value: "2019 – 2022 (freelance), 2024 – presente (a tiempo parcial)" },
         { label: "Estado", value: "En línea en acrilicol.com con mi diseño" },
         { label: "Idioma del sitio", value: "Español" },
         { label: "Código fuente", value: "Privado" },
