@@ -660,4 +660,204 @@ export const caseStudies: Record<string, Record<Locale, CaseStudy>> = {
       ],
     },
   },
+  tuwatch: {
+    en: {
+      summary:
+        "TuWatch.co is an online watch store in Bogotá, Colombia, selling watches, smartwatches and spare straps. I did the whole project on my own, from talking with stakeholders to design, development and promotion. The social media campaign I launched helped sales grow to 60,000 CAD a year.",
+      facts: [
+        { label: "Role", value: "Full Stack Developer (freelance)" },
+        { label: "Client", value: "TuWatch.co, Bogotá, Colombia" },
+        { label: "Period", value: "2019 – 2022" },
+        { label: "Status", value: "Live with my design" },
+        { label: "Site language", value: "Spanish" },
+        { label: "Platform", value: "WordPress and WooCommerce" },
+      ],
+      problem:
+        "Buying a watch online from a small store takes trust. Shoppers cannot try the watch on, and many would rather not pay before it arrives. The store had to show each product in detail, make delivery and warranty terms clear, and keep a real person within reach.",
+      audience: [
+        "Shoppers in Bogotá, who can order online and pay when the watch arrives.",
+        "Shoppers in other Colombian cities, who pay in advance and get free shipping.",
+        "Watch owners, who need a spare strap for a model they already have.",
+      ],
+      features: [
+        {
+          title: "Catalogue by gender and type",
+          description:
+            "Menus lead to men's and women's watches and to types such as quartz, smartwatch, sport and automatic, with a separate section for spare parts.",
+        },
+        {
+          title: "Detailed product pages",
+          description:
+            "Each watch has a photo gallery, functions, materials, dimensions and warranty terms, and several also have videos.",
+        },
+        {
+          title: "Guided purchase",
+          description:
+            "The product page asks the shopper to choose a colour first, then add the watch to the cart. The cart is the first of two steps to place the order.",
+        },
+        {
+          title: "Cash on delivery",
+          description:
+            "Banners on the home, category and product pages explain that orders in Bogotá can be paid on arrival, with free prepaid shipping to other cities.",
+        },
+        {
+          title: "Warranty and returns",
+          description:
+            "A three-month warranty is shown on the home page and on watch pages, with a full policy for exchanges and returns.",
+        },
+        {
+          title: "Help on WhatsApp",
+          description:
+            "A WhatsApp button stays on screen while people browse, and the footer links to the store's social networks.",
+        },
+      ],
+      architecture: [
+        "WordPress site with page layouts built in Divi.",
+        "WooCommerce for the products, categories, colour options and cart.",
+        "JavaScript and jQuery on the front end.",
+        "MySQL database behind the store.",
+        "Responsive layouts for phones, tablets and computers.",
+        "Google Site Kit and Tag Manager to measure visits.",
+      ],
+      contributions: [
+        "Did the whole project alone, from the first conversations to launch.",
+        "Spoke with stakeholders to find out what the store and its customers needed.",
+        "Built a prototype, then designed the store that is still online today.",
+        "Developed the front end and the back end, and managed the database.",
+        "Promoted the store with a social media campaign that helped sales grow to 60,000 CAD a year.",
+      ],
+    },
+    fr: {
+      summary:
+        "TuWatch.co est une boutique en ligne de Bogotá, en Colombie, qui vend des montres, des montres intelligentes et des bracelets de rechange. J'ai réalisé tout le projet seul, des échanges avec les parties prenantes à la conception, au développement et à la promotion. La campagne que j'ai lancée sur les réseaux sociaux a aidé les ventes à atteindre 60 000 CAD par an.",
+      facts: [
+        { label: "Rôle", value: "Développeur Full Stack (pigiste)" },
+        { label: "Client", value: "TuWatch.co, Bogotá, Colombie" },
+        { label: "Période", value: "2019 – 2022" },
+        { label: "Statut", value: "En ligne avec mon design" },
+        { label: "Langue du site", value: "Espagnol" },
+        { label: "Plateforme", value: "WordPress et WooCommerce" },
+      ],
+      problem:
+        "Acheter une montre en ligne dans une petite boutique demande de la confiance. On ne peut pas l'essayer, et beaucoup de gens préfèrent ne pas payer avant de la recevoir. La boutique devait présenter chaque produit en détail, expliquer clairement la livraison et la garantie, et permettre de joindre facilement une vraie personne.",
+      audience: [
+        "Les clients de Bogotá, qui peuvent commander en ligne et payer à la réception de la montre.",
+        "Les clients des autres villes de Colombie, qui paient d'avance et profitent de la livraison gratuite.",
+        "Les personnes qui ont déjà une montre et cherchent un bracelet de rechange pour leur modèle.",
+      ],
+      features: [
+        {
+          title: "Catalogue par genre et par type",
+          description:
+            "Les menus mènent aux montres pour hommes et pour femmes et à des types comme quartz, intelligente, sport et automatique, avec une section distincte pour les pièces de rechange.",
+        },
+        {
+          title: "Pages de produit détaillées",
+          description:
+            "Chaque montre a une galerie de photos, ses fonctions, ses matériaux, ses dimensions et les conditions de garantie. Plusieurs ont aussi des vidéos.",
+        },
+        {
+          title: "Achat guidé",
+          description:
+            "La page de produit invite d'abord à choisir une couleur, puis à ajouter la montre au panier. Le panier est la première des deux étapes de la commande.",
+        },
+        {
+          title: "Paiement à la livraison",
+          description:
+            "Des bannières sur la page d'accueil et les pages de catégorie et de produit expliquent que les commandes à Bogotá peuvent être payées à la réception, et que la livraison prépayée est gratuite dans les autres villes.",
+        },
+        {
+          title: "Garantie et retours",
+          description:
+            "Une garantie de trois mois est affichée sur la page d'accueil et les pages des montres, avec une politique complète d'échange et de retour.",
+        },
+        {
+          title: "Aide sur WhatsApp",
+          description:
+            "Un bouton WhatsApp reste visible pendant la navigation, et le pied de page renvoie aux réseaux sociaux de la boutique.",
+        },
+      ],
+      architecture: [
+        "Site WordPress dont les pages sont mises en forme avec Divi.",
+        "WooCommerce pour les produits, les catégories, les choix de couleur et le panier.",
+        "JavaScript et jQuery côté client.",
+        "Base de données MySQL derrière la boutique.",
+        "Mises en page adaptées aux téléphones, aux tablettes et aux ordinateurs.",
+        "Google Site Kit et Tag Manager pour mesurer les visites.",
+      ],
+      contributions: [
+        "Réalisation de tout le projet seul, des premiers échanges à la mise en ligne.",
+        "Échanges avec les parties prenantes pour cerner les besoins de la boutique et de ses clients.",
+        "Création d'un prototype, puis conception de la boutique encore en ligne aujourd'hui.",
+        "Développement du frontend et du backend, et gestion de la base de données.",
+        "Promotion de la boutique par une campagne sur les réseaux sociaux qui a aidé les ventes à atteindre 60 000 CAD par an.",
+      ],
+    },
+    es: {
+      summary:
+        "TuWatch.co es una tienda en línea de Bogotá, Colombia, que vende relojes, smartwatches y pulsos de repuesto. Hice todo el proyecto solo, desde las conversaciones con las partes interesadas hasta el diseño, el desarrollo y la promoción. La campaña que lancé en redes sociales ayudó a que las ventas llegaran a 60.000 CAD al año.",
+      facts: [
+        { label: "Rol", value: "Desarrollador Full Stack (freelance)" },
+        { label: "Cliente", value: "TuWatch.co, Bogotá, Colombia" },
+        { label: "Período", value: "2019 – 2022" },
+        { label: "Estado", value: "En línea con mi diseño" },
+        { label: "Idioma del sitio", value: "Español" },
+        { label: "Plataforma", value: "WordPress y WooCommerce" },
+      ],
+      problem:
+        "Comprar un reloj en línea en una tienda pequeña requiere confianza. El cliente no puede probárselo y muchas personas prefieren no pagar antes de recibirlo. La tienda debía mostrar cada producto en detalle, explicar con claridad el envío y la garantía, y ofrecer una forma fácil de hablar con una persona real.",
+      audience: [
+        "Clientes de Bogotá, que pueden pedir en línea y pagar al recibir el reloj.",
+        "Clientes de otras ciudades de Colombia, que pagan por adelantado y tienen envío gratis.",
+        "Personas que ya tienen un reloj y necesitan un pulso de repuesto para su modelo.",
+      ],
+      features: [
+        {
+          title: "Catálogo por género y tipo",
+          description:
+            "Los menús llevan a relojes para hombre y mujer y a tipos como quartz, smartwatch, deportivo y automático, con una sección aparte para repuestos.",
+        },
+        {
+          title: "Páginas de producto detalladas",
+          description:
+            "Cada reloj tiene galería de fotos, funciones, materiales, dimensiones y condiciones de garantía, y varios también tienen videos.",
+        },
+        {
+          title: "Compra guiada",
+          description:
+            "La página de producto pide primero elegir un color y luego añadir el reloj al carrito. El carrito es el primero de los dos pasos para hacer el pedido.",
+        },
+        {
+          title: "Pago contra entrega",
+          description:
+            "Los avisos en la página de inicio y en las de categoría y producto explican que los pedidos en Bogotá se pueden pagar al recibirlos, y que el envío a otras ciudades es gratis con pago previo.",
+        },
+        {
+          title: "Garantía y devoluciones",
+          description:
+            "La garantía de tres meses aparece en la página de inicio y en las páginas de los relojes, con una política completa de cambios y devoluciones.",
+        },
+        {
+          title: "Atención por WhatsApp",
+          description:
+            "Un botón de WhatsApp permanece visible durante la navegación, y el pie de página enlaza a las redes sociales de la tienda.",
+        },
+      ],
+      architecture: [
+        "Sitio en WordPress con páginas diseñadas en Divi.",
+        "WooCommerce para los productos, las categorías, las opciones de color y el carrito.",
+        "JavaScript y jQuery en el frontend.",
+        "Base de datos MySQL detrás de la tienda.",
+        "Diseño adaptable a teléfonos, tabletas y computadores.",
+        "Google Site Kit y Tag Manager para medir las visitas.",
+      ],
+      contributions: [
+        "Realización de todo el proyecto en solitario, desde las primeras conversaciones hasta el lanzamiento.",
+        "Conversaciones con las partes interesadas para conocer las necesidades de la tienda y de sus clientes.",
+        "Creación de un prototipo y, después, diseño de la tienda que sigue en línea hoy.",
+        "Desarrollo del frontend y el backend, y administración de la base de datos.",
+        "Promoción de la tienda con una campaña en redes sociales que ayudó a que las ventas llegaran a 60.000 CAD al año.",
+      ],
+    },
+  },
 };

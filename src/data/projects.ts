@@ -94,9 +94,15 @@ export const projects: Project[] = [
     slug: "tuwatch",
     title: "Tuwatch.co",
     description:
-      "Responsive e-commerce platform for browsing, searching, and purchasing products. Launched social media campaign that increased sales to 60K CAD yearly. Handled frontend design, backend development, and database administration.",
-    techStack: ["WordPress", "Divi", "JavaScript", "jQuery", "MySQL"],
-    screenshots: ["/images/projects/tuwatch-1.png"],
+      "Online watch store in Bogotá with cash on delivery. I did the whole project alone: stakeholder needs, prototype, design, development and a social media campaign that helped sales grow to 60K CAD a year. Built with WordPress and WooCommerce.",
+    techStack: ["WordPress", "WooCommerce", "Divi", "JavaScript", "jQuery", "MySQL"],
+    screenshots: [
+      "/images/projects/tuwatch-1.jpg",
+      "/images/projects/tuwatch-2.jpg",
+      "/images/projects/tuwatch-3.jpg",
+      "/images/projects/tuwatch-4.jpg",
+      "/images/projects/tuwatch-5.jpg",
+    ],
     liveUrl: "https://tuwatch.co",
     featured: false,
     category: "WordPress/CMS",
